@@ -6,7 +6,7 @@ export default function Footer() {
   const socials = [
     {
       name: 'Discord',
-      href: 'https://discord.gg/qAVCQ8a9S',
+      href: 'https://discord.gg/WJfTDJmEVN',
       icon: 'ri-discord-fill'
     },
     {

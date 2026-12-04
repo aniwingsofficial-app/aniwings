@@ -17,7 +17,7 @@
 [![Windows](https://img.shields.io/badge/Windows-v1.3.2-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/windows-v1.3.2)
 [![Linux](https://img.shields.io/badge/Linux-v1.3.2-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/silentaesir/aniwings-app/releases/tag/linux-v1.3.2)
 [![Website](https://img.shields.io/badge/Official_Website-Visit-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ani-wings.web.app/)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/qAVCQ8a9S)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WJfTDJmEVN)
 
 <br>
 
@@ -588,7 +588,7 @@ Stay updated with AniWings development, report bugs, suggest features, or just t
 
 | Platform | Community |
 | --- | --- |
-| 💬 **Discord** | [Join AniWings Discord](https://discord.gg/qAVCQ8a9S) |
+| 💬 **Discord** | [Join AniWings Discord](https://discord.gg/WJfTDJmEVN) |
 | 📢 **Telegram** | [Join AniWings Community](https://t.me/aniwings_community) |
 | 🔴 **Reddit** | [r/AniWings_Official](https://www.reddit.com/r/AniWings_Official/) |
 | 📥 **Download Portal** | [aniwings-app.pages.dev](https://aniwings-app.pages.dev/) |
@@ -620,7 +620,7 @@ All anime titles, artwork, trademarks, logos, and related intellectual property 
 
 <br>
 
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/qAVCQ8a9S)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WJfTDJmEVN)
 [![Telegram](https://img.shields.io/badge/Telegram-Join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aniwings_community)
 [![Reddit](https://img.shields.io/badge/Reddit-Community-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/AniWings_Official/)
 
