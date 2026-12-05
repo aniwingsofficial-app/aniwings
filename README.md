@@ -10,8 +10,8 @@
 
 <br>
 
-[![Total Downloads](https://img.shields.io/badge/Total_Downloads-9.3k+-FF2A54?style=for-the-badge&logo=github&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases)
-[![Mobile Downloads](https://img.shields.io/badge/Mobile-v1.3.3-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/v1.3.3)
+[![Total Downloads](https://img.shields.io/badge/Total_Downloads-9.7k+-FF2A54?style=for-the-badge&logo=github&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases)
+[![Mobile Downloads](https://img.shields.io/badge/Mobile-v1.3.4-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/v1.3.4)
 [![iOS](https://img.shields.io/badge/iOS-v1.3.3-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/ios-v1.3.3)
 [![TV Downloads](https://img.shields.io/badge/Android_TV-v1.3.3-00A8E1?style=for-the-badge&logo=androidtv&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/tv-v1.3.3)
 [![Windows](https://img.shields.io/badge/Windows-v1.3.2-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/windows-v1.3.2)
@@ -41,12 +41,12 @@ Total download counts breakdown across all official releases:
 
 | Device / Platform | Total Downloads | Latest Version | Supported Systems & Formats | Release Tag |
 | :--- | :---: | :---: | :--- | :---: |
-| 📱 **Android Mobile** | **8,325+** (~8.3k) | `v1.3.3` | Universal APK, ARM64-v8a APK, armeabi-v7a APK | [`v1.3.3`](https://github.com/silentaesir/aniwings-app/releases/tag/v1.3.3) |
-| 🍎 **iOS (iPhone & iPad)** | **3+** *(New)* | `v1.3.3` | Universal iOS Package (`.ipa`) | [`ios-v1.3.3`](https://github.com/silentaesir/aniwings-app/releases/tag/ios-v1.3.3) |
-| 📺 **Android TV** | **940+** | `v1.3.3` | Universal TV APK, ARM64 TV APK, armeabi-v7a TV APK | [`tv-v1.3.3`](https://github.com/silentaesir/aniwings-app/releases/tag/tv-v1.3.3) |
-| 🪟 **Windows PC** | **39+** *(New)* | `v1.3.2` | Windows Setup (.exe), Standalone (.exe), Portable (.zip) | [`windows-v1.3.2`](https://github.com/silentaesir/aniwings-app/releases/tag/windows-v1.3.2) |
-| 🐧 **Linux PC** | **12+** *(New)* | `v1.3.2` | Universal Linux (.AppImage) | [`linux-v1.3.2`](https://github.com/silentaesir/aniwings-app/releases/tag/linux-v1.3.2) |
-| 🌟 **Total Across Devices** | **9,319+** (~9.3k) | — | **All Supported Platforms** | — |
+| 📱 **Android Mobile** | **8,618+** (~8.6k) | `v1.3.4` | Universal APK, ARM64-v8a APK, armeabi-v7a APK | [`v1.3.4`](https://github.com/silentaesir/aniwings-app/releases/tag/v1.3.4) |
+| 🍎 **iOS (iPhone & iPad)** | **17+** *(New)* | `v1.3.3` | Universal iOS Package (`.ipa`) | [`ios-v1.3.3`](https://github.com/silentaesir/aniwings-app/releases/tag/ios-v1.3.3) |
+| 📺 **Android TV** | **1,002+** | `v1.3.3` | Universal TV APK, ARM64 TV APK, armeabi-v7a TV APK | [`tv-v1.3.3`](https://github.com/silentaesir/aniwings-app/releases/tag/tv-v1.3.3) |
+| 🪟 **Windows PC** | **51+** *(New)* | `v1.3.2` | Windows Setup (.exe), Standalone (.exe), Portable (.zip) | [`windows-v1.3.2`](https://github.com/silentaesir/aniwings-app/releases/tag/windows-v1.3.2) |
+| 🐧 **Linux PC** | **13+** *(New)* | `v1.3.2` | Universal Linux (.AppImage) | [`linux-v1.3.2`](https://github.com/silentaesir/aniwings-app/releases/tag/linux-v1.3.2) |
+| 🌟 **Total Across Devices** | **9,701+** (~9.7k) | — | **All Supported Platforms** | — |
 
 ---
 
@@ -80,21 +80,21 @@ Discover anime, browse seasonal releases, follow airing schedules, manage your l
 
 # 📥 Downloads
 
-## 📱 Android Mobile — v1.3.3 `(8,325+ Downloads)`
+## 📱 Android Mobile — v1.3.4 `(8,618+ Downloads)`
 
 Choose the build that best matches your Android device.
 
 | Build | Architecture / Device | Download |
 | --- | --- | :---: |
-| **Universal APK** | Most Android phones & tablets (All ABIs) | [![Download](https://img.shields.io/badge/Download-Universal_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/v1.3.3/AniWings-universal.apk) |
-| **ARM64-v8a APK** | Modern 64-bit Android devices | [![Download](https://img.shields.io/badge/Download-ARM64--v8a-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/v1.3.3/AniWings-arm64-v8a.apk) |
-| **armeabi-v7a APK** | Older 32-bit Android devices | [![Download](https://img.shields.io/badge/Download-armeabi--v7a-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/v1.3.3/AniWings-armeabi-v7a.apk) |
+| **Universal APK** | Most Android phones & tablets (All ABIs) | [![Download](https://img.shields.io/badge/Download-Universal_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-universal.apk) |
+| **ARM64-v8a APK** | Modern 64-bit Android devices | [![Download](https://img.shields.io/badge/Download-ARM64--v8a-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-arm64-v8a.apk) |
+| **armeabi-v7a APK** | Older 32-bit Android devices | [![Download](https://img.shields.io/badge/Download-armeabi--v7a-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-armeabi-v7a.apk) |
 
 > 💡 **Not sure which one to download?** Choose the **Universal APK**.
 
 ---
 
-## 📺 Android TV — v1.3.3 `(940+ Downloads)`
+## 📺 Android TV — v1.3.3 `(1,002+ Downloads)`
 
 Optimized for **Android TV, Google TV, Amazon Fire TV, NVIDIA Shield TV, and compatible Android TV boxes**.
 
@@ -108,7 +108,7 @@ Optimized for **Android TV, Google TV, Amazon Fire TV, NVIDIA Shield TV, and com
 
 ---
 
-## 🪟 Windows (PC) — v1.3.2 `(39+ Downloads)`
+## 🪟 Windows (PC) — v1.3.2 `(51+ Downloads)`
 
 Native 64-bit desktop builds for **Windows 10 and Windows 11**.
 
@@ -122,7 +122,7 @@ Native 64-bit desktop builds for **Windows 10 and Windows 11**.
 
 ---
 
-## 🐧 Linux (PC) — v1.3.2 `(12+ Downloads)`
+## 🐧 Linux (PC) — v1.3.2 `(13+ Downloads)`
 
 Native Linux build for **Ubuntu, Debian, Fedora, Arch Linux, Linux Mint, and derivatives**.
 
@@ -134,7 +134,7 @@ Native Linux build for **Ubuntu, Debian, Fedora, Arch Linux, Linux Mint, and der
 
 ---
 
-## 🍎 iOS (iPhone & iPad) — v1.3.3 `(3+ Downloads)`
+## 🍎 iOS (iPhone & iPad) — v1.3.3 `(17+ Downloads)`
 
 Official installable `.ipa` package for **iPhone and iPad** devices.
 

@@ -38,7 +38,7 @@ export default function Home({ updateData }) {
     return (count || 0).toLocaleString();
   };
 
-  const DEFAULT_GITHUB_RELEASE_URL = 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.3/AniWings-universal.apk';
+  const DEFAULT_GITHUB_RELEASE_URL = 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-universal.apk';
   const DEFAULT_IOS_RELEASE_URL = 'https://github.com/silentaesir/aniwings-app/releases/download/ios-v1.3.3/AniWings-ios.ipa';
   const DEFAULT_TV_RELEASE_URL = 'https://github.com/silentaesir/aniwings-app/releases/download/tv-v1.3.3/aniwings-tv-v1.3.3-universal.apk';
 
@@ -54,8 +54,8 @@ export default function Home({ updateData }) {
   const universalDownloadUrl = updateData?.universalUrl || downloadUrl;
   const arm64DownloadUrl = updateData?.arm64Url || downloadUrl;
   const armv7DownloadUrl = updateData?.armv7Url || updateData?.armV7Url || downloadUrl;
-  const fileSize = updateData?.fileSize || '190.0 MB';
-  const updatedAt = updateData?.updatedAt || '2026-11-26';
+  const fileSize = updateData?.fileSize || '190.4 MB';
+  const updatedAt = updateData?.updatedAt || '2026-12-05';
   const releaseNotes = updateData?.releaseNotes;
 
   const iosData = updateData?.ios;
@@ -131,7 +131,7 @@ export default function Home({ updateData }) {
           <div className="big-intro-content reveal active">
             <div className="bi-left">
               <div className="version-badge">
-                <span className="badge-new">v{updateData?.version || '1.3.3'}</span>
+                <span className="badge-new">v{updateData?.version || '1.3.4'}</span>
                 <span className="version-text">
                   <i className="ri-download-cloud-line" style={{ marginRight: '5px' }}></i>
                   {formatCount(downloadStats.total)}+ Total Downloads
@@ -393,7 +393,7 @@ export default function Home({ updateData }) {
                     <div className="dlu-rn-header">
                       <h4 className="dlu-rn-title">
                         <i className="ri-smartphone-line" style={{ color: 'var(--accent-primary)' }}></i>
-                        <span>v{updateData?.version || '1.3.3'} Release Notes</span>
+                        <span>v{updateData?.version || '1.3.4'} Release Notes</span>
                       </h4>
                       <span className="dlu-rn-date">{updatedAt}</span>
                     </div>

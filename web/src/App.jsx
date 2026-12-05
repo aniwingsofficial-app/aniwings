@@ -5,19 +5,19 @@ import Footer from './components/Footer';
 import Home from './pages/Home';
 
 const DEFAULT_UPDATE_DATA = {
-  version: '1.3.3',
-  url: 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.3/AniWings-universal.apk',
-  universalUrl: 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.3/AniWings-universal.apk',
-  arm64Url: 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.3/AniWings-arm64-v8a.apk',
-  armv7Url: 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.3/AniWings-armeabi-v7a.apk',
+  version: '1.3.4',
+  url: 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-universal.apk',
+  universalUrl: 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-universal.apk',
+  arm64Url: 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-arm64-v8a.apk',
+  armv7Url: 'https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-armeabi-v7a.apk',
   iosUrl: 'https://github.com/silentaesir/aniwings-app/releases/download/ios-v1.3.3/AniWings-ios.ipa',
   windowsUrl: 'https://github.com/silentaesir/aniwings-app/releases/download/windows-v1.3.2/aniwings-desktop-windows-v1.3.2-setup.exe',
   linuxUrl: 'https://github.com/silentaesir/aniwings-app/releases/download/linux-v1.3.2/aniwings-desktop-linux-v1.3.2.AppImage',
   mandatory: true,
-  releaseNotes: '• Simplified Discord Rich Presence setup for a smoother experience.\n• Enhanced search functionality: users can now search anime by genre.\n• General bug fixes, performance improvements, and app optimizations for Android and iOS.',
-  minVersion: '1.3.3',
-  fileSize: '190.0 MB',
-  updatedAt: '2026-11-26',
+  releaseNotes: '• Fixed the My List page so saved manga titles open properly.\n• Added several user-suggested features and improvements.\n• Fixed UI issues in the video player for a smoother playback experience.\n• Fixed MyAnimeList (MAL) API integration and synchronization issues.\n• Optimized overall app performance and stability.',
+  minVersion: '1.3.4',
+  fileSize: '190.4 MB',
+  updatedAt: '2026-12-05',
   appName: 'silentaesir',
   displayName: 'AniWings',
   githubUser: 'silentaesir',
@@ -106,13 +106,13 @@ const DEFAULT_UPDATE_DATA = {
     appName: 'AniWings Desktop'
   },
   downloadStats: {
-    total: 9319,
-    mobile: 8325,
-    tv: 940,
-    windows: 39,
-    linux: 12,
-    desktop: 51,
-    ios: 3
+    total: 9701,
+    mobile: 8618,
+    tv: 1002,
+    windows: 51,
+    linux: 13,
+    desktop: 64,
+    ios: 17
   }
 };
 

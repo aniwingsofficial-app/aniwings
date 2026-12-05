@@ -13,13 +13,13 @@ export const LEGACY_BASE = {
 };
 
 export const FALLBACK_STATS = {
-  total: 9319,
-  mobile: 8325,
-  tv: 940,
-  windows: 39,
-  linux: 12,
-  desktop: 51,
-  ios: 3,
+  total: 9701,
+  mobile: 8618,
+  tv: 1002,
+  windows: 51,
+  linux: 13,
+  desktop: 64,
+  ios: 17,
 };
 
 export async function fetchLiveDownloadStats(initialFallback = FALLBACK_STATS) {
