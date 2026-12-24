@@ -673,17 +673,6 @@ Stay updated with AniWings development, report bugs, suggest features, or just t
 
 ---
 
-# 📜 In-App Purchases & Legal Terms
-
-Core anime, manga, and light novel browsing and playback in AniWings are free with **no subscriptions** and **no intrusive banner or pop-up ads**. Optional **AniWings Coins** digital packs (`₹10–₹100 INR` or `$0.15–$1.20 USD`) are processed exclusively via **Razorpay** (not Google Pay), alongside voluntary rewarded Support Ads that help fund server infrastructure and unlock optional profile customizations, themes, app languages, and age-gated settings.
-
-- 📄 **Full In-App Purchase Terms & Conditions:** [https://aniwings-app.pages.dev/terms](https://aniwings-app.pages.dev/terms)
-- 📧 **Billing & Legal Support:** `aniwingsofficialdeveloper@gmail.com`
-
-> AniWings Coins and Wing Aura are virtual digital licenses with zero monetary or cash value, are non-transferable, and are generally final and non-refundable once credited except where required by mandatory consumer protection law or verified non-delivery. Please review the complete [In-App Purchase Terms & Conditions](https://aniwings-app.pages.dev/terms) before submitting any payment.
-
----
-
 # ⚠️ Disclaimer
 
 AniWings is an independent anime client.
