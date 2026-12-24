@@ -29,7 +29,7 @@
 
 <br>
 
-**[Downloads](#-downloads) • [APK Certificate & VirusTotal](#-apk-signing-certificate--virustotal-verification) • [What's New in v1.4.1](#-whats-new-in-v141) • [Download Statistics](#-download-statistics) • [Features](#-features) • [Manga & Light Novels](#-manga--light-novel-reader-with-offline-downloads) • [Watch Rooms & Lounge](#-aniwings-lounge-watch-rooms--social) • [In-App Purchase Terms](#-in-app-purchases--legal-terms) • [Installation](#-installation) • [Community](#-community)**
+**[Downloads](#-downloads) • [APK Certificate & VirusTotal](#-apk-signing-certificate--virustotal-verification) • [What's New in v1.4.1](#-whats-new-in-v141) • [Download Statistics](#-download-statistics) • [Features](#-features) • [Manga & Light Novels](#-manga--light-novel-reader-with-offline-downloads) • [Watch Rooms & Lounge](#-aniwings-lounge-watch-rooms--social) • [Installation](#-installation) • [Community](#-community)**
 
 </div>
 
