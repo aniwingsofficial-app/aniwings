@@ -1,6 +1,5 @@
-const GITHUB_RELEASES_URL = 'https://api.github.com/repos/silentaesir/aniwings-app/releases?per_page=100';
-const CACHE_KEY = 'aniwings_download_stats_v3';
-const CACHE_TTL_MS = 10 * 60 * 1000; // 10 minutes cache to avoid hitting GitHub rate limits
+const CACHE_KEY = 'aniwings_download_stats_v4';
+const CACHE_TTL_MS = 10 * 60 * 1000;
 
 export const LEGACY_BASE = {
   total: 8954,
@@ -22,7 +21,12 @@ export const FALLBACK_STATS = {
   ios: 17,
 };
 
-export async function fetchLiveDownloadStats(initialFallback = FALLBACK_STATS) {
+/**
+ * Merges download statistics from update.json with baseline guarantees.
+ * Optionally queries an explicit public releases endpoint only when configured
+ * via `options.liveStatsApiUrl`, avoiding failing 404 requests for private repos.
+ */
+export async function fetchLiveDownloadStats(initialFallback = FALLBACK_STATS, options = {}) {
   const base = {
     total: Math.max(Number(initialFallback?.total) || 0, FALLBACK_STATS.total),
     mobile: Math.max(Number(initialFallback?.mobile) || 0, FALLBACK_STATS.mobile),
@@ -33,7 +37,11 @@ export async function fetchLiveDownloadStats(initialFallback = FALLBACK_STATS) {
     ios: Math.max(Number(initialFallback?.ios) || 0, FALLBACK_STATS.ios),
   };
 
-  // 1. Try reading from cache
+  const liveStatsApiUrl = options?.liveStatsApiUrl;
+  if (!liveStatsApiUrl) {
+    return base;
+  }
+
   if (typeof window !== 'undefined' && window.localStorage) {
     try {
       const cached = localStorage.getItem(CACHE_KEY);
@@ -52,19 +60,18 @@ export async function fetchLiveDownloadStats(initialFallback = FALLBACK_STATS) {
         }
       }
     } catch {
-      // Ignore localStorage errors
+      // Ignore localStorage read errors
     }
   }
 
-  // 2. Fetch fresh stats from GitHub API
   try {
-    const res = await fetch(GITHUB_RELEASES_URL);
+    const res = await fetch(liveStatsApiUrl);
     if (!res.ok) {
-      throw new Error(`GitHub API HTTP ${res.status}`);
+      return base;
     }
     const releases = await res.json();
     if (!Array.isArray(releases)) {
-      throw new Error('Invalid releases response');
+      return base;
     }
 
     let liveTotal = 0;
@@ -81,7 +88,6 @@ export async function fetchLiveDownloadStats(initialFallback = FALLBACK_STATS) {
         const count = Number(asset.download_count) || 0;
         const name = (asset.name || '').toLowerCase();
 
-        // Only count installer and package binaries
         if (!name.match(/\.(apk|ipa|exe|zip|appimage|deb|rpm|tar\.gz)$/)) {
           return;
         }
@@ -94,7 +100,13 @@ export async function fetchLiveDownloadStats(initialFallback = FALLBACK_STATS) {
         } else if (name.includes('windows') || name.endsWith('.exe') || releaseTag.includes('windows')) {
           liveWindows += count;
           liveDesktop += count;
-        } else if (name.includes('linux') || name.endsWith('.appimage') || name.endsWith('.deb') || name.endsWith('.rpm') || releaseTag.includes('linux')) {
+        } else if (
+          name.includes('linux') ||
+          name.endsWith('.appimage') ||
+          name.endsWith('.deb') ||
+          name.endsWith('.rpm') ||
+          releaseTag.includes('linux')
+        ) {
           liveLinux += count;
           liveDesktop += count;
         } else if (name.includes('desktop') || name.endsWith('.zip') || releaseTag.includes('desktop')) {
@@ -125,8 +137,7 @@ export async function fetchLiveDownloadStats(initialFallback = FALLBACK_STATS) {
     }
 
     return stats;
-  } catch (err) {
-    console.warn('Could not fetch live GitHub release stats, using baseline stats:', err);
+  } catch {
     return base;
   }
 }

@@ -1,56 +1,79 @@
 import { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 
-export default function Navbar() {
+const NAV_ITEMS = [
+  { label: 'Overview', href: '#heading-content', id: 'heading-content', icon: 'ri-home-4-line' },
+  { label: 'Showcase', href: '#section-about', id: 'section-about', icon: 'ri-movie-2-line' },
+  { label: 'Features', href: '#section-features', id: 'section-features', icon: 'ri-layout-grid-line' },
+  { label: 'Downloads', href: '#section-download', id: 'section-download', icon: 'ri-download-2-line' },
+];
+
+export default function Navbar({ version = '1.4.1' }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('heading-content');
+  const location = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 30);
+      setScrolled(window.scrollY > 24);
     };
+    handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   useEffect(() => {
-    const sections = ['heading-content', 'section-about', 'section-features', 'section-download'];
-    const observers = sections.map((id) => {
+    const sectionIds = ['heading-content', 'section-about', 'section-features', 'section-download'];
+    const observers = sectionIds.map((id) => {
       const el = document.getElementById(id);
       if (!el) return null;
       const observer = new IntersectionObserver(
         ([entry]) => {
           if (entry.isIntersecting) setActiveSection(id);
         },
-        { rootMargin: '-40% 0px -55% 0px' }
+        { rootMargin: '-35% 0px -55% 0px' }
       );
       observer.observe(el);
       return observer;
     });
+
     return () => observers.forEach((obs) => obs && obs.disconnect());
-  }, []);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [location.pathname]);
 
   useEffect(() => {
     document.body.style.overflow = menuOpen ? 'hidden' : '';
-    return () => { document.body.style.overflow = ''; };
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setMenuOpen(false);
+    };
+    if (menuOpen) {
+      window.addEventListener('keydown', onKeyDown);
+    }
+    return () => {
+      document.body.style.overflow = '';
+      window.removeEventListener('keydown', onKeyDown);
+    };
   }, [menuOpen]);
 
-  const navLinks = [
-    { label: 'Home', href: '#heading-content', id: 'heading-content', icon: 'ri-home-4-line', activeIcon: 'ri-home-4-fill' },
-    { label: 'About', href: '#section-about', id: 'section-about', icon: 'ri-information-line', activeIcon: 'ri-information-fill' },
-    { label: 'Features', href: '#section-features', id: 'section-features', icon: 'ri-sparkling-2-line', activeIcon: 'ri-sparkling-2-fill' },
-    { label: 'Download', href: '#section-download', id: 'section-download', icon: 'ri-download-2-line', activeIcon: 'ri-download-2-fill' },
-  ];
-
-  const handleNavClick = (e, href) => {
+  const handleNavClick = (e, item) => {
     e.preventDefault();
     setMenuOpen(false);
-    const el = document.querySelector(href);
+
+    if (location.pathname !== '/') {
+      navigate('/', { state: { scrollTo: item.id } });
+      return;
+    }
+
+    const el = document.getElementById(item.id);
     if (el) el.scrollIntoView({ behavior: 'smooth' });
   };
 
-  const handleFollowClick = (e) => {
+  const handleCommunityClick = (e) => {
     e.preventDefault();
     setMenuOpen(false);
     const footer = document.getElementById('footer');
@@ -58,105 +81,128 @@ export default function Navbar() {
   };
 
   return (
-    <>
-      <nav className={`navbar${scrolled ? ' scrolled' : ''}`}>
-        <div className="navbar__inner">
-
-          {/* Column 1 — Logo */}
-          <Link to="/" className="navbar__logo">
+    <header className={`site-nav${scrolled ? ' is-scrolled' : ''}`}>
+      <div className="site-nav__bar">
+        <Link to="/" className="site-nav__brand" onClick={() => setMenuOpen(false)}>
+          <span className="site-nav__logo-frame">
             <img src="/images/logo.png" alt="AniWings" />
-            <span className="navbar__logo-text">
-              Ani<span>Wings</span>
-            </span>
-          </Link>
+          </span>
+          <span className="site-nav__wordmark">
+            Ani<span>Wings</span>
+          </span>
+          <span className="site-nav__ver-tag">v{version}</span>
+        </Link>
 
-          {/* Column 2 — Desktop Nav Links */}
-          <ul className="navbar__links">
-            {navLinks.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  className={`navbar__link${activeSection === link.id ? ' active' : ''}`}
-                  onClick={(e) => handleNavClick(e, link.href)}
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+        <nav className="site-nav__links" aria-label="Primary Navigation">
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeSection === item.id;
+            return (
+              <a
+                key={item.id}
+                href={`/${item.href}`}
+                className={`site-nav__link${isActive ? ' is-active' : ''}`}
+                onClick={(e) => handleNavClick(e, item)}
+              >
+                {item.label}
+              </a>
+            );
+          })}
+        </nav>
 
-          {/* Column 3 — Right side: Follow CTA + Hamburger */}
-          <div className="navbar__right">
-            <a
-              href="#footer"
-              className="navbar__cta"
-              onClick={handleFollowClick}
-              id="navbar-follow-btn"
-            >
-              <i className="ri-heart-line"></i>
-              Follow
-            </a>
+        <div className="site-nav__actions">
+          <a
+            href="#footer"
+            className="site-nav__cta"
+            onClick={handleCommunityClick}
+            id="navbar-follow-btn"
+          >
+            <i className="ri-discord-line" aria-hidden="true"></i>
+            <span>Community</span>
+          </a>
 
-            <button
-              className={`navbar__hamburger${menuOpen ? ' open' : ''}`}
-              onClick={() => setMenuOpen(!menuOpen)}
-              aria-label="Toggle menu"
-            >
-              <span></span>
-              <span></span>
-              <span></span>
-            </button>
-          </div>
-
+          <button
+            type="button"
+            className={`site-nav__toggle${menuOpen ? ' is-open' : ''}`}
+            onClick={() => setMenuOpen((prev) => !prev)}
+            aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-nav-drawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
         </div>
+      </div>
 
-        {/* Mobile Navigation Drawer Overlay & Card */}
-        <div className={`navbar__mobile-backdrop${menuOpen ? ' open' : ''}`} onClick={() => setMenuOpen(false)} />
+      <div
+        className={`mobile-drawer-backdrop${menuOpen ? ' is-open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+        aria-hidden="true"
+      />
 
-        <div className={`navbar__mobile${menuOpen ? ' open' : ''}`}>
-          <div className="navbar__mobile-header">
-            <div className="navbar__mobile-brand">
-              <img src="/images/logo.png" alt="AniWings" />
-              <span>Menu</span>
+      <aside
+        id="mobile-nav-drawer"
+        className={`mobile-drawer${menuOpen ? ' is-open' : ''}`}
+        aria-label="Mobile Navigation"
+      >
+        <div className="mobile-drawer__head">
+          <div className="mobile-drawer__id">
+            <img src="/images/logo.png" alt="AniWings" />
+            <div>
+              <strong>AniWings</strong>
+              <span>Release v{version}</span>
             </div>
-            <button className="navbar__mobile-close" onClick={() => setMenuOpen(false)} aria-label="Close menu">
-              <i className="ri-close-line"></i>
-            </button>
           </div>
-
-          <div className="navbar__mobile-links">
-            {navLinks.map((link) => {
-              const isActive = activeSection === link.id;
-              return (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  className={`navbar__mobile-link${isActive ? ' active' : ''}`}
-                  onClick={(e) => handleNavClick(e, link.href)}
-                >
-                  <div className="navbar__mobile-link-icon">
-                    <i className={isActive ? link.activeIcon : link.icon}></i>
-                  </div>
-                  <span className="navbar__mobile-link-label">{link.label}</span>
-                  {isActive && <span className="navbar__mobile-active-dot" />}
-                </a>
-              );
-            })}
-          </div>
-
-          <div className="navbar__mobile-footer">
-            <a
-              href="#footer"
-              className="navbar__mobile-cta"
-              onClick={handleFollowClick}
-            >
-              <i className="ri-heart-fill"></i>
-              <span>Follow Us</span>
-            </a>
-          </div>
+          <button
+            type="button"
+            className="mobile-drawer__close"
+            onClick={() => setMenuOpen(false)}
+            aria-label="Close menu"
+          >
+            <i className="ri-close-line"></i>
+          </button>
         </div>
-      </nav>
-    </>
+
+        <div className="mobile-drawer__list">
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeSection === item.id;
+            return (
+              <a
+                key={item.id}
+                href={`/${item.href}`}
+                className={`mobile-drawer__link${isActive ? ' is-active' : ''}`}
+                onClick={(e) => handleNavClick(e, item)}
+              >
+                <span className="mobile-drawer__icon">
+                  <i className={item.icon}></i>
+                </span>
+                <span className="mobile-drawer__label">{item.label}</span>
+                <i className="ri-arrow-right-s-line mobile-drawer__arrow"></i>
+              </a>
+            );
+          })}
+        </div>
+
+        <div className="mobile-drawer__foot">
+          <a
+            href="#section-download"
+            className="aw-btn aw-btn--primary mobile-drawer__dl"
+            onClick={(e) => handleNavClick(e, { href: '#section-download', id: 'section-download' })}
+          >
+            <i className="ri-download-2-line"></i>
+            <span>Get AniWings v{version}</span>
+          </a>
+          <a
+            href="#footer"
+            className="aw-btn aw-btn--ghost mobile-drawer__dl"
+            onClick={handleCommunityClick}
+          >
+            <i className="ri-group-line"></i>
+            <span>Join Community</span>
+          </a>
+        </div>
+      </aside>
+    </header>
   );
 }
-

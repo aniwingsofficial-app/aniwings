@@ -10,18 +10,18 @@
 
 <br>
 
-[![Total Downloads](https://img.shields.io/badge/Total_Downloads-9.7k+-FF2A54?style=for-the-badge&logo=github&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases)
-[![Mobile Downloads](https://img.shields.io/badge/Mobile-v1.3.4-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/v1.3.4)
-[![iOS](https://img.shields.io/badge/iOS-v1.3.3-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/ios-v1.3.3)
-[![TV Downloads](https://img.shields.io/badge/Android_TV-v1.3.3-00A8E1?style=for-the-badge&logo=androidtv&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/tv-v1.3.3)
-[![Windows](https://img.shields.io/badge/Windows-v1.3.2-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/tag/windows-v1.3.2)
-[![Linux](https://img.shields.io/badge/Linux-v1.3.2-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/silentaesir/aniwings-app/releases/tag/linux-v1.3.2)
+[![Total Downloads](https://img.shields.io/badge/Total_Downloads-9.7k+-FF2A54?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases)
+[![Mobile Downloads](https://img.shields.io/badge/Mobile-v1.4.1-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/tag/v1.4.1)
+[![iOS](https://img.shields.io/badge/iOS-v1.4.1-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/tag/ios-v1.4.1)
+[![TV Downloads](https://img.shields.io/badge/Android_TV-v1.3.6-00A8E1?style=for-the-badge&logo=androidtv&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/tag/tv-v1.3.6)
+[![Windows](https://img.shields.io/badge/Windows-v1.3.2-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/tag/windows-v1.3.2)
+[![Linux](https://img.shields.io/badge/Linux-v1.3.2-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/aniwingsofficial-app/aniwings/releases/tag/linux-v1.3.2)
 [![Website](https://img.shields.io/badge/Official_Website-Visit-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ani-wings.web.app/)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WJfTDJmEVN)
 
 <br>
 
-[![GitHub Release](https://img.shields.io/github/v/release/silentaesir/aniwings-app?style=flat-square&label=Latest%20Release)](https://github.com/silentaesir/aniwings-app/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/aniwingsofficial-app/aniwings?style=flat-square&label=Latest%20Release)](https://github.com/aniwingsofficial-app/aniwings/releases)
 ![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20TV%20%7C%20Windows%20%7C%20Linux-blue?style=flat-square)
 ![Extensions](https://img.shields.io/badge/Extensions-Mobile-purple?style=flat-square)
 ![Ads](https://img.shields.io/badge/Ads-Optional-success?style=flat-square)
@@ -29,7 +29,7 @@
 
 <br>
 
-**[Downloads](#-downloads) • [Download Statistics](#-download-statistics) • [Features](#-features) • [Manga & Light Novels](#-manga--light-novel-reader-with-offline-downloads) • [Discord Rich Presence](#-discord-rich-presence-setup) • [Desktop Sync & Import/Export](#-desktop-library-sync--import--export) • [TV Sign-In](#-tv-sign-in-qr-code--manual-login) • [Installation](#-installation) • [Community](#-community)**
+**[Downloads](#-downloads) • [APK Certificate & VirusTotal](#-apk-signing-certificate--virustotal-verification) • [What's New in v1.4.1](#-whats-new-in-v141) • [Download Statistics](#-download-statistics) • [Features](#-features) • [Manga & Light Novels](#-manga--light-novel-reader-with-offline-downloads) • [Watch Rooms & Lounge](#-aniwings-lounge-watch-rooms--social) • [In-App Purchase Terms](#-in-app-purchases--legal-terms) • [Installation](#-installation) • [Community](#-community)**
 
 </div>
 
@@ -41,11 +41,11 @@ Total download counts breakdown across all official releases:
 
 | Device / Platform | Total Downloads | Latest Version | Supported Systems & Formats | Release Tag |
 | :--- | :---: | :---: | :--- | :---: |
-| 📱 **Android Mobile** | **8,618+** (~8.6k) | `v1.3.4` | Universal APK, ARM64-v8a APK, armeabi-v7a APK | [`v1.3.4`](https://github.com/silentaesir/aniwings-app/releases/tag/v1.3.4) |
-| 🍎 **iOS (iPhone & iPad)** | **17+** *(New)* | `v1.3.3` | Universal iOS Package (`.ipa`) | [`ios-v1.3.3`](https://github.com/silentaesir/aniwings-app/releases/tag/ios-v1.3.3) |
-| 📺 **Android TV** | **1,002+** | `v1.3.3` | Universal TV APK, ARM64 TV APK, armeabi-v7a TV APK | [`tv-v1.3.3`](https://github.com/silentaesir/aniwings-app/releases/tag/tv-v1.3.3) |
-| 🪟 **Windows PC** | **51+** *(New)* | `v1.3.2` | Windows Setup (.exe), Standalone (.exe), Portable (.zip) | [`windows-v1.3.2`](https://github.com/silentaesir/aniwings-app/releases/tag/windows-v1.3.2) |
-| 🐧 **Linux PC** | **13+** *(New)* | `v1.3.2` | Universal Linux (.AppImage) | [`linux-v1.3.2`](https://github.com/silentaesir/aniwings-app/releases/tag/linux-v1.3.2) |
+| 📱 **Android Mobile** | **8,618+** (~8.6k) | `v1.4.1` | Universal APK, ARM64-v8a APK, armeabi-v7a APK | [`v1.4.1`](https://github.com/aniwingsofficial-app/aniwings/releases/tag/v1.4.1) |
+| 🍎 **iOS (iPhone & iPad)** | **17+** *(New)* | `v1.4.1` | Universal iOS Package (`.ipa`) | [`ios-v1.4.1`](https://github.com/aniwingsofficial-app/aniwings/releases/tag/ios-v1.4.1) |
+| 📺 **Android TV** | **1,002+** | `v1.3.6` | Universal TV APK, ARM64 TV APK, armeabi-v7a TV APK | [`tv-v1.3.6`](https://github.com/aniwingsofficial-app/aniwings/releases/tag/tv-v1.3.6) |
+| 🪟 **Windows PC** | **51+** *(New)* | `v1.3.2` | Windows Setup (.exe), Standalone (.exe), Portable (.zip) | [`windows-v1.3.2`](https://github.com/aniwingsofficial-app/aniwings/releases/tag/windows-v1.3.2) |
+| 🐧 **Linux PC** | **13+** *(New)* | `v1.3.2` | Universal Linux (.AppImage) | [`linux-v1.3.2`](https://github.com/aniwingsofficial-app/aniwings/releases/tag/linux-v1.3.2) |
 | 🌟 **Total Across Devices** | **9,701+** (~9.7k) | — | **All Supported Platforms** | — |
 
 ---
@@ -80,29 +80,61 @@ Discover anime, browse seasonal releases, follow airing schedules, manage your l
 
 # 📥 Downloads
 
-## 📱 Android Mobile — v1.3.4 `(8,618+ Downloads)`
+## 📱 Android Mobile — v1.4.1 `(8,618+ Downloads)`
 
 Choose the build that best matches your Android device.
 
 | Build | Architecture / Device | Download |
 | --- | --- | :---: |
-| **Universal APK** | Most Android phones & tablets (All ABIs) | [![Download](https://img.shields.io/badge/Download-Universal_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-universal.apk) |
-| **ARM64-v8a APK** | Modern 64-bit Android devices | [![Download](https://img.shields.io/badge/Download-ARM64--v8a-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-arm64-v8a.apk) |
-| **armeabi-v7a APK** | Older 32-bit Android devices | [![Download](https://img.shields.io/badge/Download-armeabi--v7a-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/v1.3.4/AniWings-armeabi-v7a.apk) |
+| **Universal APK** | Most Android phones & tablets (All ABIs) | [![Download](https://img.shields.io/badge/Download-Universal_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/v1.4.1/AniWings-universal.apk) |
+| **ARM64-v8a APK** | Modern 64-bit Android devices | [![Download](https://img.shields.io/badge/Download-ARM64--v8a-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/v1.4.1/AniWings-arm64-v8a.apk) |
+| **armeabi-v7a APK** | Older 32-bit Android devices | [![Download](https://img.shields.io/badge/Download-armeabi--v7a-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/v1.4.1/AniWings-armeabi-v7a.apk) |
 
 > 💡 **Not sure which one to download?** Choose the **Universal APK**.
 
+### 🔐 APK Signing Certificate & VirusTotal Verification
+
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F66_Clean-3DDC84?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/3d4f5c949ce6737ceb3536f927199b94985f94278f3148c2d8cecb6d9ceb8236/detection)
+
+Verify `AniWings-universal.apk` against the official VirusTotal report (`0 / 66` security vendors flagged as malicious as of `2026-12-24 05:06:03 UTC`):
+
+- **VirusTotal Scan Report:** [Detection (`0 / 66`)](https://www.virustotal.com/gui/file/3d4f5c949ce6737ceb3536f927199b94985f94278f3148c2d8cecb6d9ceb8236/detection) • [Full File & Certificate Details](https://www.virustotal.com/gui/file/3d4f5c949ce6737ceb3536f927199b94985f94278f3148c2d8cecb6d9ceb8236/details)
+
+#### Package & Cryptographic Checksums (`AniWings-universal.apk`)
+
+| Property | Value |
+| :--- | :--- |
+| **Package Name** | `com.aniwings.app` |
+| **Main Activity** | `com.aniwings.app.IntroActivity` |
+| **Displayed / Internal Version** | `1.4.1` (`versionCode: 22`) |
+| **SDK Compatibility** | Min SDK `24` · Target SDK `36` |
+| **File Size** | `200.03 MB` (`209,751,709 bytes`) |
+| **SHA-256** | `3d4f5c949ce6737ceb3536f927199b94985f94278f3148c2d8cecb6d9ceb8236` |
+| **SHA-1** | `9bc2c75bbb1afcfbd624888b40b25544ae7ff6bf` |
+| **MD5** | `34aacad97ccf8d81bc7cc49ec928449c` |
+
+#### Android Signing Certificate
+
+| Attribute | Value |
+| :--- | :--- |
+| **Certificate Subject** | `CN:AniWings, O:AniWings, OU:Android` (`Common Name: AniWings`, `Organization: AniWings`, `Organizational Unit: Android`) |
+| **Certificate Issuer** | `CN:AniWings, O:AniWings, OU:Android` |
+| **Serial Number** | `cfeee9cea034ae60` |
+| **Certificate Thumbprint** | `6ebd252ba533b27a9c8e1d1f5be0d627e5f65005` |
+| **Valid From** | `2026-09-15 14:17:24` |
+| **Valid To** | `2054-01-31 14:17:24` |
+
 ---
 
-## 📺 Android TV — v1.3.3 `(1,002+ Downloads)`
+## 📺 Android TV — v1.3.6 `(1,002+ Downloads)`
 
 Optimized for **Android TV, Google TV, Amazon Fire TV, NVIDIA Shield TV, and compatible Android TV boxes**.
 
 | Build | Recommended Device | Download |
 | --- | --- | :---: |
-| **Universal TV APK** | Most TVs & TV boxes (All ABIs) | [![Download](https://img.shields.io/badge/Download-TV_Universal-00A8E1?style=flat-square&logo=androidtv&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/tv-v1.3.3/aniwings-tv-v1.3.3-universal.apk) |
-| **ARM64-v8a TV APK** | Modern 64-bit TV devices | [![Download](https://img.shields.io/badge/Download-TV_ARM64-00A8E1?style=flat-square&logo=androidtv&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/tv-v1.3.3/aniwings-tv-v1.3.3-arm64-v8a.apk) |
-| **armeabi-v7a TV APK** | Older 32-bit TV boxes | [![Download](https://img.shields.io/badge/Download-TV_ARMv7-00A8E1?style=flat-square&logo=androidtv&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/tv-v1.3.3/aniwings-tv-v1.3.3-armeabi-v7a.apk) |
+| **Universal TV APK** | Most TVs & TV boxes (All ABIs) | [![Download](https://img.shields.io/badge/Download-TV_Universal-00A8E1?style=flat-square&logo=androidtv&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/tv-v1.3.6/aniwings-tv-v1.3.6-universal.apk) |
+| **ARM64-v8a TV APK** | Modern 64-bit TV devices | [![Download](https://img.shields.io/badge/Download-TV_ARM64-00A8E1?style=flat-square&logo=androidtv&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/tv-v1.3.6/aniwings-tv-v1.3.6-arm64-v8a.apk) |
+| **armeabi-v7a TV APK** | Older 32-bit TV boxes | [![Download](https://img.shields.io/badge/Download-TV_ARMv7-00A8E1?style=flat-square&logo=androidtv&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/tv-v1.3.6/aniwings-tv-v1.3.6-armeabi-v7a.apk) |
 
 > 📺 For most televisions and TV boxes, choose the **Universal TV APK**.
 
@@ -114,9 +146,9 @@ Native 64-bit desktop builds for **Windows 10 and Windows 11**.
 
 | Build | Type & Recommendation | Download |
 | --- | --- | :---: |
-| **Windows Setup (.exe)** | Windows 10 & 11 (Installer with Start & Desktop shortcuts) | [![Download](https://img.shields.io/badge/Download-Windows_Setup-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/windows-v1.3.2/aniwings-desktop-windows-v1.3.2-setup.exe) |
-| **Windows Standalone (.exe)** | Windows 10 & 11 (Portable Single Executable / Direct Run) | [![Download](https://img.shields.io/badge/Download-Standalone_EXE-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/windows-v1.3.2/aniwings-desktop-windows-v1.3.2.exe) |
-| **Windows Portable (.zip)** | Windows 10 & 11 (Portable Archive / No Installation) | [![Download](https://img.shields.io/badge/Download-Portable_ZIP-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/windows-v1.3.2/aniwings-desktop-windows-v1.3.2-portable.zip) |
+| **Windows Setup (.exe)** | Windows 10 & 11 (Installer with Start & Desktop shortcuts) | [![Download](https://img.shields.io/badge/Download-Windows_Setup-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/windows-v1.3.2/aniwings-desktop-windows-v1.3.2-setup.exe) |
+| **Windows Standalone (.exe)** | Windows 10 & 11 (Portable Single Executable / Direct Run) | [![Download](https://img.shields.io/badge/Download-Standalone_EXE-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/windows-v1.3.2/aniwings-desktop-windows-v1.3.2.exe) |
+| **Windows Portable (.zip)** | Windows 10 & 11 (Portable Archive / No Installation) | [![Download](https://img.shields.io/badge/Download-Portable_ZIP-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/windows-v1.3.2/aniwings-desktop-windows-v1.3.2-portable.zip) |
 
 > 🪟 **Recommendation:** Use **Windows Setup (.exe)** for standard installation, or **Windows Standalone (.exe)** / **Portable (.zip)** for zero-install portable use.
 
@@ -128,23 +160,38 @@ Native Linux build for **Ubuntu, Debian, Fedora, Arch Linux, Linux Mint, and der
 
 | Build | Distribution & Format | Download |
 | --- | --- | :---: |
-| **Linux (.AppImage)** | Universal Linux x86_64 (Self-contained, all distributions) | [![Download](https://img.shields.io/badge/Download-Linux_AppImage-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/silentaesir/aniwings-app/releases/download/linux-v1.3.2/aniwings-desktop-linux-v1.3.2.AppImage) |
+| **Linux (.AppImage)** | Universal Linux x86_64 (Self-contained, all distributions) | [![Download](https://img.shields.io/badge/Download-Linux_AppImage-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/aniwingsofficial-app/aniwings/releases/download/linux-v1.3.2/aniwings-desktop-linux-v1.3.2.AppImage) |
 
 > 🐧 **Recommendation:** Use **Linux (.AppImage)** for instant execution across all Linux distributions.
 
 ---
 
-## 🍎 iOS (iPhone & iPad) — v1.3.3 `(17+ Downloads)`
+## 🍎 iOS (iPhone & iPad) — v1.4.1 `(17+ Downloads)`
 
 Official installable `.ipa` package for **iPhone and iPad** devices.
 
 | Build | Device & Format | Download |
 | --- | --- | :---: |
-| **AniWings iOS (.ipa)** | iPhone & iPad (Universal iOS Package) | [![Download](https://img.shields.io/badge/Download-iOS_IPA-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/silentaesir/aniwings-app/releases/download/ios-v1.3.3/AniWings-ios.ipa) |
+| **AniWings iOS (.ipa)** | iPhone & iPad (Universal iOS Package) | [![Download](https://img.shields.io/badge/Download-iOS_IPA-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/aniwingsofficial-app/aniwings/releases/download/ios-v1.4.1/AniWings-ios.ipa) |
 
 > 📱 **iOS Users (`AniWings-ios.ipa`):** Download the `.ipa` and install it using **SideStore**, **AltStore**, **Sideloadly**, **Feather**, or **TrollStore**.
 
-> 📱 **iOS Users (`AniWings-ios.ipa`):** Download the `.ipa` and install it using **SideStore**, **AltStore**, **Sideloadly**, **Feather**, or **TrollStore**.
+---
+
+# 🆕 What's New in v1.4.1
+
+AniWings **v1.4.1** brings major playback, reading, privacy, offline, and real-time social upgrades across **Android** and **iOS**:
+
+- 📺 **Android Picture-in-Picture (PiP)** *(Android)* — Continue watching in a floating window while multitasking across apps.
+- 🔊 **Novel Read-Aloud & AMOLED Themes** *(Read-Aloud TTS on Android; AMOLED themes on Android & iOS)* — Listen to Light Novels hands-free with speed controls and enjoy true pitch-black AMOLED viewing modes.
+- ⏭️ **Smarter OP/ED/Recap Auto-Skip** — Improved intro/outro/recap skipping with seekbar chapter markers and an instant **Undo** action.
+- 🍿 **Watch Room Redesign** — Live party mini-chat alongside real-time synchronized episode playback.
+- 📶 **Auto Next-Episode Wi-Fi Downloads** — Automatically queue and download upcoming episodes when connected to Wi-Fi.
+- 🎯 **85% Auto-Scrobble & Custom Watchlist Collections** — Auto-scrobble episodes at 85% progress to MAL/AniList and organize titles into custom collections.
+- ✈️ **Offline Library Mode & AniWings Wrapped** — Browse downloaded episodes, manga, and novels cleanly offline, and explore personalized AniWings Wrapped viewing recaps.
+- 🔒 **App PIN Lock & Private Mode** — Lock the app with a 4-digit PIN and browse privately without recording watch history.
+- 💬 **AniWings Lounge & Friend Chat Upgrades** — Fixed chat spacing and auto-scroll, blue read ticks, live online indicators, real-time `@mention` and friend alerts, verified staff badges, role pings (`@everyone`, `@AniWings Staff`, `@Admin`), polls, Anime/Manga/Wrapped media share cards, `||spoiler||` tags, swipe-to-reply, and message editing.
+- 🏅 **New Permanent Badge System** — Earn immutable cohort, activity, support, and genre badges showcased in your Permanent Badge Vault, Lounge, Friends, and Leaderboard.
 
 ---
 
@@ -167,7 +214,7 @@ AniWings provides multiple ways to find and watch supported anime content.
 
 # 📖 Manga & Light Novel Reader (with Offline Downloads)
 
-> ### 📱 Available on AniWings Mobile (Android & iOS)
+> ### 📱 Available on AniWings Mobile (Android)
 
 AniWings Mobile now includes a full-featured **Manga and Light Novel Reader** with built-in **offline downloading**, bringing you a complete entertainment hub for anime, manga, and light novels across both Android and iOS devices.
 
@@ -184,7 +231,20 @@ AniWings Mobile now includes a full-featured **Manga and Light Novel Reader** wi
 ### 🎨 Customized Reader Experience
 - 📖 **Multiple Reading Modes** — Left-to-right, right-to-left (Manga), continuous vertical scroll (Webtoon), and customizable text reflow for light novels (font sizes, line spacing, margins).
 - 🔍 **Zoom & Aspect Fit** — Smooth pinch-to-zoom and aspect ratio fitting tailored for mobile screens (Android & iOS).
-- 🌙 **Eye Comfort & Dark Mode** — Optimized reading brightness and pure dark background for late-night sessions.
+- 🌙 **Eye Comfort, AMOLED & Dark Modes** — Optimized reading brightness, Warm Sepia, Paper Light, and true pitch-black AMOLED themes for late-night sessions.
+- 🔊 **Novel Read-Aloud (TTS)** *(Android)* — Hands-free text-to-speech narration for Light Novel chapters with adjustable playback speed.
+
+---
+
+# 💬 AniWings Lounge, Watch Rooms & Social
+
+> ### 📱 Available on AniWings Mobile (Android)
+
+- 🗣️ **AniWings Lounge (`#announcements` & `#global-chat`)** — Read Markdown release announcements and chat live with the community with polls, anime GIFs, photos, `||spoilers||`, media share cards, swipe-to-reply, message editing, role pings, and verified staff badges.
+- 👥 **Friends & Real-Time Direct Chat** — Add friends, track live online indicators and blue read ticks, receive real-time mention & friend alerts, challenge friends with Watch Dares, or commit to Buddy Binge Pacts.
+- 🍿 **Redesigned Watch Rooms** — Host or join synchronized watch parties featuring live party mini-chat and episode sync.
+- 🏅 **Permanent Badge System & Wing Aura** — Unlock permanent cohort and activity badges in your Badge Vault and climb the Wing Aura leaderboard.
+- 📊 **AniWings Wrapped & 85% Auto-Scrobble** — Review your anime stats with AniWings Wrapped and sync episode progress automatically at 85% completion.
 
 ---
 
@@ -228,7 +288,7 @@ AniWings Desktop provides effortless synchronization and complete data portabili
 
 # 🔌 Mobile Extension Support
 
-> ### 📱 Available on AniWings Mobile (Android & iOS)
+> ### 📱 Available on AniWings Mobile (Android)
 
 AniWings Mobile includes a modular **extension-based provider system** that allows users to expand the app with additional anime providers instead of relying entirely on the built-in servers.
 
@@ -264,7 +324,7 @@ This gives the mobile app a more flexible architecture where additional compatib
 - 🛠️ **Expandable Architecture** — Additional compatible providers can be supported over time.
 - 🌐 **Provider Flexibility** — Users aren't limited exclusively to AniWings' built-in server selection.
 
-> **Note:** The Extension Manager is currently a **Mobile feature (Android & iOS)**. Extensions are not currently supported by the Android TV version. Availability and functionality can vary between individual extensions.
+> **Note:** Aniyomi-compatible APK extensions are supported on **Android Mobile**. Extensions are not supported on iOS (iPhone & iPad) or Android TV — iOS users can enjoy AniWings' built-in streaming servers and native iOS source ports. Availability and functionality can vary between individual extensions.
 
 ---
 
@@ -273,6 +333,17 @@ This gives the mobile app a more flexible architecture where additional compatib
 | Feature | Support |
 | --- | :---: |
 | 📖 Manga & Light Novel Reader | ✅ |
+| 🔊 Novel Read-Aloud (TTS) | ✅ *(Android)* |
+| 📺 Picture-in-Picture (PiP) | ✅ *(Android)* |
+| 🌑 AMOLED System Themes | ✅ |
+| ⏭️ Smarter OP/ED/Recap Auto-Skip (Undo & Seekbar Markers) | ✅ |
+| 🍿 Watch Rooms (Mini-Chat & Episode Sync) | ✅ |
+| 💬 AniWings Lounge & Friend Chat | ✅ |
+| 🏅 Permanent Badge Vault & Wing Aura | ✅ |
+| 📊 AniWings Wrapped & 85% Auto-Scrobble | ✅ |
+| 🔒 App PIN Lock & Private Mode | ✅ |
+| 📶 Auto Next-Episode Wi-Fi Downloads | ✅ |
+| 🗂️ Custom Watchlist Collections & Offline Library Mode | ✅ |
 | ⬇️ Offline Manga & Novel Downloads | ✅ |
 | 🎮 Discord Rich Presence with Easy Setup | ✅ |
 | 🔌 Extension System & Extension Manager | ✅ |
@@ -433,7 +504,7 @@ https://aniwings-app.pages.dev
 1. Download:
 
 ```text
-aniwings-tv-v1.3.3-universal.apk
+aniwings-tv-v1.3.6-universal.apk
 ```
 
 2. Copy the APK to a USB flash drive.
@@ -535,7 +606,13 @@ Feature availability across platforms:
 | 🔑 Manual Account Login | ✅ | ✅ | ✅ | ✅ |
 | 📱 QR Login Controller | ✅ | — | — | — |
 | 📺 QR Login Receiver | — | ✅ | — | — |
-| Extension System & Manager | ✅ | ❌ | ❌ | ❌ |
+| 📺 Picture-in-Picture (PiP) | ✅ *(Android)* | — | — | — |
+| 🔊 Novel Read-Aloud (TTS) | ✅ *(Android)* | — | — | — |
+| 🌑 AMOLED Themes & Custom Themes | ✅ | — | — | — |
+| 🍿 Watch Rooms & AniWings Lounge | ✅ | — | — | — |
+| 🔒 App PIN Lock & Private Mode | ✅ | — | — | — |
+| 🗂️ Custom Collections & Offline Library Mode | ✅ | — | — | — |
+| Extension System & Manager | ✅ *(Android)* | ❌ | ❌ | ❌ |
 | Episode Downloads | ✅ | — | ✅ | ✅ |
 | Custom DNS | ✅ | — | — | — |
 | Profile Customization | ✅ | — | ✅ | ✅ |
@@ -593,6 +670,17 @@ Stay updated with AniWings development, report bugs, suggest features, or just t
 | 🔴 **Reddit** | [r/AniWings_Official](https://www.reddit.com/r/AniWings_Official/) |
 | 📥 **Download Portal** | [aniwings-app.pages.dev](https://aniwings-app.pages.dev/) |
 | 🌐 **Website** | [ani-wings.web.app](https://ani-wings.web.app/) |
+
+---
+
+# 📜 In-App Purchases & Legal Terms
+
+Core anime, manga, and light novel browsing and playback in AniWings are free with **no subscriptions** and **no intrusive banner or pop-up ads**. Optional **AniWings Coins** digital packs (`₹10–₹100 INR` or `$0.15–$1.20 USD`) are processed exclusively via **Razorpay** (not Google Pay), alongside voluntary rewarded Support Ads that help fund server infrastructure and unlock optional profile customizations, themes, app languages, and age-gated settings.
+
+- 📄 **Full In-App Purchase Terms & Conditions:** [https://aniwings-app.pages.dev/terms](https://aniwings-app.pages.dev/terms)
+- 📧 **Billing & Legal Support:** `aniwingsofficialdeveloper@gmail.com`
+
+> AniWings Coins and Wing Aura are virtual digital licenses with zero monetary or cash value, are non-transferable, and are generally final and non-refundable once credited except where required by mandatory consumer protection law or verified non-delivery. Please review the complete [In-App Purchase Terms & Conditions](https://aniwings-app.pages.dev/terms) before submitting any payment.
 
 ---
 

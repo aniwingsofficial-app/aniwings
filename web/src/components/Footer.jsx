@@ -1,81 +1,150 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+
+const SOCIALS = [
+  {
+    name: 'Discord',
+    handle: 'Live Server & Support',
+    href: 'https://discord.gg/WJfTDJmEVN',
+    icon: 'ri-discord-fill',
+  },
+  {
+    name: 'Telegram',
+    handle: '@aniwings_community',
+    href: 'https://t.me/aniwings_community',
+    icon: 'ri-telegram-fill',
+  },
+  {
+    name: 'Reddit',
+    handle: 'r/AniWings_Official',
+    href: 'https://www.reddit.com/r/AniWings_Official/',
+    icon: 'ri-reddit-fill',
+  },
+];
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
+  const location = useLocation();
+  const navigate = useNavigate();
 
-  const socials = [
-    {
-      name: 'Discord',
-      href: 'https://discord.gg/WJfTDJmEVN',
-      icon: 'ri-discord-fill'
-    },
-    {
-      name: 'Telegram',
-      href: 'https://t.me/aniwings_community',
-      icon: 'ri-telegram-fill'
-    },
-    {
-      name: 'Reddit',
-      href: 'https://www.reddit.com/r/AniWings_Official/',
-      icon: 'ri-reddit-fill'
+  const handleSectionLink = (e, id) => {
+    e.preventDefault();
+    if (location.pathname !== '/') {
+      navigate('/', { state: { scrollTo: id } });
+      return;
     }
-  ];
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
 
   return (
-    <div id="footer" style={{ borderTop: '1px solid rgba(255, 255, 255, 0.05)' }}>
-      <div className="container">
-        <div className="footer-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
-          <div className="footer-logo-container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px', marginBottom: '1.5rem' }}>
-            <img src="/images/logo.png" alt="AniWings logo" className="footer-logo-img" style={{ height: '40px', width: 'auto', borderRadius: '8px' }} />
-            <Link to="/" className="footer-logo-text" style={{ fontFamily: "'Outfit', sans-serif", fontSize: '24px', fontWeight: 800, letterSpacing: '-0.5px' }}>
-              Ani<span style={{ color: 'var(--accent-primary)' }}>Wings</span>
+    <footer id="footer" className="site-footer">
+      <div className="aw-container">
+        <div className="footer-grid">
+          <div className="footer-brand-col">
+            <Link to="/" className="footer-brand">
+              <img src="/images/logo.png" alt="AniWings logo" />
+              <span>
+                Ani<span className="accent">Wings</span>
+              </span>
             </Link>
+            <p className="footer-manifesto">
+              Independent anime streaming, manga &amp; light novel reader, and real-time Watch Rooms
+              built for Android, iOS, Android TV, Windows, and Linux. Zero mandatory accounts, zero
+              intrusive pop-ups.
+            </p>
+            <div className="footer-socials">
+              {SOCIALS.map((social) => (
+                <a
+                  key={social.name}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="footer-social-pill"
+                  title={social.name}
+                >
+                  <i className={social.icon} aria-hidden="true"></i>
+                  <span>{social.name}</span>
+                </a>
+              ))}
+            </div>
           </div>
-          <p className="desc" style={{ color: 'var(--text-secondary)', maxWidth: '500px', fontSize: '14px', lineHeight: '1.6', marginBottom: '1.5rem' }}>
-            AniWings is a top-tier anime client for Android. It lets you stream thousands of HD episodes smoothly and completely free with no intrusive ads or sign-ups.
+
+          <div className="footer-col">
+            <h3 className="footer-col-title">Navigation</h3>
+            <ul className="footer-list">
+              <li>
+                <a href="/#heading-content" onClick={(e) => handleSectionLink(e, 'heading-content')}>
+                  Overview
+                </a>
+              </li>
+              <li>
+                <a href="/#section-about" onClick={(e) => handleSectionLink(e, 'section-about')}>
+                  Player &amp; TV Tour
+                </a>
+              </li>
+              <li>
+                <a href="/#section-features" onClick={(e) => handleSectionLink(e, 'section-features')}>
+                  Features &amp; Capabilities
+                </a>
+              </li>
+              <li>
+                <a href="/#section-download" onClick={(e) => handleSectionLink(e, 'section-download')}>
+                  Release Downloads
+                </a>
+              </li>
+              <li>
+                <a href="https://ani-wings.web.app/" target="_blank" rel="noopener noreferrer">
+                  AniWings Web App
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div className="footer-col">
+            <h3 className="footer-col-title">Platforms &amp; Support</h3>
+            <ul className="footer-list">
+              <li>
+                <a href="/#dl-android" onClick={(e) => handleSectionLink(e, 'section-download')}>
+                  Android &amp; iOS Releases
+                </a>
+              </li>
+              <li>
+                <a href="/#dl-tv" onClick={(e) => handleSectionLink(e, 'section-download')}>
+                  Android TV &amp; Desktop
+                </a>
+              </li>
+              <li>
+                <a href="/#apk-verification" onClick={(e) => handleSectionLink(e, 'apk-verification')}>
+                  APK Certificate &amp; VirusTotal
+                </a>
+              </li>
+              <li>
+                <a href="mailto:aniwingsofficialdeveloper@gmail.com">Developer Support</a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/aniwingsofficial-app/aniwings/releases"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub Release Archive
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <p className="footer-disclaimer">
+            AniWings acts strictly as a client interface and does not host, upload, or own
+            third-party anime, manga, or novel media.
           </p>
-          <div className="fl-socials" style={{ display: 'flex', gap: '1.5rem', marginBottom: '2rem' }}>
-            {socials.map((social) => (
-              <a 
-                key={social.name}
-                href={social.href} 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="fbi-icon" 
-                title={social.name}
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  width: '44px',
-                  height: '44px',
-                  borderRadius: '50%',
-                  background: 'rgba(255, 255, 255, 0.03)',
-                  border: '1px solid rgba(255, 255, 255, 0.05)',
-                  color: 'var(--text-secondary)',
-                  fontSize: '20px',
-                  transition: 'all 0.3s ease'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.background = 'rgba(255, 42, 84, 0.1)';
-                  e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                  e.currentTarget.style.color = 'var(--accent-primary)';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)';
-                  e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.05)';
-                  e.currentTarget.style.color = 'var(--text-secondary)';
-                }}
-              >
-                <i className={social.icon}></i>
-              </a>
-            ))}
-          </div>
-          <div className="copyright" style={{ color: 'var(--text-muted)', fontSize: '12px', borderTop: '1px solid rgba(255, 255, 255, 0.03)', width: '100%', paddingTop: '1.5rem' }}>
-            &copy; {currentYear} AniWings. All rights reserved. Built for anime lovers.
+          <div className="footer-meta-row">
+            <span>&copy; {currentYear} AniWings. Built independently for anime fans.</span>
+            <span className="footer-build-stamp">ANDROID · IOS · TV · WIN · LINUX</span>
           </div>
         </div>
       </div>
-    </div>
+    </footer>
   );
 }
