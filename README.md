@@ -103,20 +103,20 @@ Choose the build that best matches your Android device.
 
 ### 🛡️ Release Integrity & VirusTotal Verification
 
-[![VirusTotal Mobile v1.4.2](https://img.shields.io/badge/VirusTotal-Verify_v1.4.2_SHA256_(0_Threats_%3D_Clean)-3DDC84?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31)
-[![VirusTotal TV v1.4.0](https://img.shields.io/badge/VirusTotal-Verify_TV_v1.4.0_SHA256-00A8E1?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507)
+[![VirusTotal Mobile v1.4.2](https://img.shields.io/badge/VirusTotal-Verify_v1.4.2_SHA256_(0_Threats_%3D_Clean)-3DDC84?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31/detection)
+[![VirusTotal TV v1.4.0](https://img.shields.io/badge/VirusTotal-Verify_TV_v1.4.0_SHA256-00A8E1?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507/detection)
 
-> **Why VirusTotal displays `0` (`0 / N`):** On VirusTotal, a score of **`0`** (e.g., `0 / 66`) means **zero security vendors flagged the binary as malicious** — `0` is the clean status, not a warning. All checksums below are verified directly from the official release binaries and match GitHub Release digests 1:1, with no private keys or signing certificate metadata exposed.
+> **Why VirusTotal displays `0` (`0 / N`):** On VirusTotal, a score of **`0`** (e.g., `0 / 66`) means **zero security vendors flagged the binary as malicious** — `0` is the clean status, not a warning. All SHA-256 checksums below match official GitHub Release digests 1:1.
 
-| Release Binary | Version | Exact File Size | Official SHA-256 Checksum | VirusTotal Lookup |
+| Release Binary | Version | File Size | Official SHA-256 Checksum | VirusTotal Detection |
 | :--- | :---: | :--- | :--- | :---: |
-| `AniWings-universal.apk` | `1.4.2` (`Code 23`) | `204.35 MB` (`214,272,863 bytes`) | `ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31` | [Verify](https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31) |
-| `AniWings-arm64-v8a.apk` | `1.4.2` | `100.54 MB` (`105,418,796 bytes`) | `8b4558595749961059608198e61c7028abcec62b56500a8634aa3da1a8d4d80b` | [Verify](https://www.virustotal.com/gui/file/8b4558595749961059608198e61c7028abcec62b56500a8634aa3da1a8d4d80b) |
-| `AniWings-armeabi-v7a.apk` | `1.4.2` | `96.30 MB` (`100,980,094 bytes`) | `0ba743c2473dc2be42321d4e2e2e2b7e2738fda03d281163aa63ad7b0b991d30` | [Verify](https://www.virustotal.com/gui/file/0ba743c2473dc2be42321d4e2e2e2b7e2738fda03d281163aa63ad7b0b991d30) |
-| `AniWings-ios.ipa` | `1.4.2` | `61.76 MB` (`64,758,029 bytes`) | `a9b40231fca4109b85a0bf34e22bd080c615cefe363a8e1731f1c199ba88f551` | [Verify](https://www.virustotal.com/gui/file/a9b40231fca4109b85a0bf34e22bd080c615cefe363a8e1731f1c199ba88f551) |
-| `aniwings-tv-v1.4.0-universal.apk` | `1.4.0` (`Code 21`) | `71.45 MB` (`74,924,328 bytes`) | `4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507` | [Verify](https://www.virustotal.com/gui/file/4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507) |
-| `aniwings-tv-v1.4.0-arm64-v8a.apk` | `1.4.0` | `32.20 MB` (`33,759,496 bytes`) | `9b47a20418d0ce1413d2acd1e0ddbf91185e2259d14c65f861603313a3315eae` | [Verify](https://www.virustotal.com/gui/file/9b47a20418d0ce1413d2acd1e0ddbf91185e2259d14c65f861603313a3315eae) |
-| `aniwings-tv-v1.4.0-armeabi-v7a.apk` | `1.4.0` | `30.27 MB` (`31,739,978 bytes`) | `2c7ceb0c2b1188ebe1245e8285d6d0e48689f0f37d904e45b4e065cddabfd37e` | [Verify](https://www.virustotal.com/gui/file/2c7ceb0c2b1188ebe1245e8285d6d0e48689f0f37d904e45b4e065cddabfd37e) |
+| `AniWings-universal.apk` | `1.4.2` | `204.3 MB` | `ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31` | [Detection](https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31/detection) |
+| `AniWings-arm64-v8a.apk` | `1.4.2` | `100.5 MB` | `8b4558595749961059608198e61c7028abcec62b56500a8634aa3da1a8d4d80b` | [Detection](https://www.virustotal.com/gui/file/8b4558595749961059608198e61c7028abcec62b56500a8634aa3da1a8d4d80b/detection) |
+| `AniWings-armeabi-v7a.apk` | `1.4.2` | `96.3 MB` | `0ba743c2473dc2be42321d4e2e2e2b7e2738fda03d281163aa63ad7b0b991d30` | [Detection](https://www.virustotal.com/gui/file/0ba743c2473dc2be42321d4e2e2e2b7e2738fda03d281163aa63ad7b0b991d30/detection) |
+| `AniWings-ios.ipa` | `1.4.2` | `61.8 MB` | `a9b40231fca4109b85a0bf34e22bd080c615cefe363a8e1731f1c199ba88f551` | [Detection](https://www.virustotal.com/gui/file/a9b40231fca4109b85a0bf34e22bd080c615cefe363a8e1731f1c199ba88f551/detection) |
+| `aniwings-tv-v1.4.0-universal.apk` | `1.4.0` | `71.5 MB` | `4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507` | [Detection](https://www.virustotal.com/gui/file/4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507/detection) |
+| `aniwings-tv-v1.4.0-arm64-v8a.apk` | `1.4.0` | `32.2 MB` | `9b47a20418d0ce1413d2acd1e0ddbf91185e2259d14c65f861603313a3315eae` | [Detection](https://www.virustotal.com/gui/file/9b47a20418d0ce1413d2acd1e0ddbf91185e2259d14c65f861603313a3315eae/detection) |
+| `aniwings-tv-v1.4.0-armeabi-v7a.apk` | `1.4.0` | `30.3 MB` | `2c7ceb0c2b1188ebe1245e8285d6d0e48689f0f37d904e45b4e065cddabfd37e` | [Detection](https://www.virustotal.com/gui/file/2c7ceb0c2b1188ebe1245e8285d6d0e48689f0f37d904e45b4e065cddabfd37e/detection) |
 
 ---
 

@@ -30,28 +30,21 @@ function detectClientOS() {
 
 const RELEASE_INTEGRITY = {
   mobileVersion: '1.4.2',
-  mobileCode: '23',
-  packageName: 'com.aniwings.app',
-  mainActivity: 'com.aniwings.app.IntroActivity',
-  minSdk: '24',
-  targetSdk: '36',
-  universalSize: '204.35 MB (214,272,863 bytes)',
+  universalSize: '204.3 MB',
   universalSha256: 'ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31',
   arm64Sha256: '8b4558595749961059608198e61c7028abcec62b56500a8634aa3da1a8d4d80b',
   armv7Sha256: '0ba743c2473dc2be42321d4e2e2e2b7e2738fda03d281163aa63ad7b0b991d30',
   iosSha256: 'a9b40231fca4109b85a0bf34e22bd080c615cefe363a8e1731f1c199ba88f551',
-  iosSize: '61.76 MB (64,758,029 bytes)',
+  iosSize: '61.8 MB',
   tvVersion: '1.4.0',
-  tvCode: '21',
-  tvPackageName: 'com.example.aniwings',
-  tvUniversalSize: '71.45 MB (74,924,328 bytes)',
+  tvUniversalSize: '71.5 MB',
   tvUniversalSha256: '4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507',
   tvArm64Sha256: '9b47a20418d0ce1413d2acd1e0ddbf91185e2259d14c65f861603313a3315eae',
   tvArmv7Sha256: '2c7ceb0c2b1188ebe1245e8285d6d0e48689f0f37d904e45b4e065cddabfd37e',
   vtMobileUrl:
-    'https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31',
+    'https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31/detection',
   vtTvUrl:
-    'https://www.virustotal.com/gui/file/4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507',
+    'https://www.virustotal.com/gui/file/4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507/detection',
 };
 
 export default function DownloadHub({
@@ -69,6 +62,7 @@ export default function DownloadHub({
   });
   const [copiedCmd, setCopiedCmd] = useState(false);
   const [copiedField, setCopiedField] = useState(null);
+  const [showAllChecksums, setShowAllChecksums] = useState(false);
 
   const handleCopyValue = (key, value) => {
     if (navigator?.clipboard?.writeText) {
@@ -707,13 +701,13 @@ export default function DownloadHub({
             <div>
               <span className="apk-verify-badge">
                 <i className="ri-shield-check-line" aria-hidden="true"></i>
-                <span>SHA-256 ALIGNED · VIRUSTOTAL 0 DETECTIONS = CLEAN · v{RELEASE_INTEGRITY.mobileVersion} &amp; TV v{RELEASE_INTEGRITY.tvVersion}</span>
+                <span>SHA-256 VERIFIED · VIRUSTOTAL 0 DETECTIONS = CLEAN · v{RELEASE_INTEGRITY.mobileVersion} &amp; TV v{RELEASE_INTEGRITY.tvVersion}</span>
               </span>
               <h3>Release Integrity &amp; VirusTotal Verification</h3>
               <p>
                 Verify downloaded binaries against their official GitHub Release SHA-256 checksums.
-                On VirusTotal, a <code>0 / N</code> score means <strong>zero vendors flagged any threat (clean)</strong>.
-                No private signing keys or certificate credentials are published.
+                On VirusTotal, a <code>0 / N</code> detection score means{' '}
+                <strong>zero security vendors flagged any threat (clean)</strong>.
               </p>
             </div>
 
@@ -744,16 +738,10 @@ export default function DownloadHub({
           <div className="apk-verify-grid">
             <div className="apk-verify-card">
               <div className="apk-verify-card__top">
-                <span>MOBILE &amp; IOS CHECKSUMS (v{RELEASE_INTEGRITY.mobileVersion})</span>
-                <span className="apk-verify-ok">{RELEASE_INTEGRITY.packageName}</span>
+                <span>MOBILE &amp; IOS CHECKSUMS</span>
+                <span className="apk-verify-ok">v{RELEASE_INTEGRITY.mobileVersion}</span>
               </div>
               <dl className="apk-verify-list">
-                <div className="apk-verify-row">
-                  <dt>Package &amp; Version</dt>
-                  <dd>
-                    <code>{RELEASE_INTEGRITY.packageName}</code> · v{RELEASE_INTEGRITY.mobileVersion} (Code {RELEASE_INTEGRITY.mobileCode}) · SDK {RELEASE_INTEGRITY.minSdk}&ndash;{RELEASE_INTEGRITY.targetSdk}
-                  </dd>
-                </div>
                 <div className="apk-verify-row">
                   <dt>AniWings-universal.apk ({RELEASE_INTEGRITY.universalSize})</dt>
                   <dd className="apk-hash-line">
@@ -769,33 +757,31 @@ export default function DownloadHub({
                     </button>
                   </dd>
                 </div>
-                <div className="apk-verify-row">
-                  <dt>AniWings-arm64-v8a.apk SHA-256</dt>
-                  <dd><code>{RELEASE_INTEGRITY.arm64Sha256}</code></dd>
-                </div>
-                <div className="apk-verify-row">
-                  <dt>AniWings-armeabi-v7a.apk SHA-256</dt>
-                  <dd><code>{RELEASE_INTEGRITY.armv7Sha256}</code></dd>
-                </div>
-                <div className="apk-verify-row">
-                  <dt>AniWings-ios.ipa ({RELEASE_INTEGRITY.iosSize})</dt>
-                  <dd><code>{RELEASE_INTEGRITY.iosSha256}</code></dd>
-                </div>
+                {showAllChecksums && (
+                  <>
+                    <div className="apk-verify-row">
+                      <dt>AniWings-arm64-v8a.apk SHA-256</dt>
+                      <dd><code>{RELEASE_INTEGRITY.arm64Sha256}</code></dd>
+                    </div>
+                    <div className="apk-verify-row">
+                      <dt>AniWings-armeabi-v7a.apk SHA-256</dt>
+                      <dd><code>{RELEASE_INTEGRITY.armv7Sha256}</code></dd>
+                    </div>
+                    <div className="apk-verify-row">
+                      <dt>AniWings-ios.ipa ({RELEASE_INTEGRITY.iosSize})</dt>
+                      <dd><code>{RELEASE_INTEGRITY.iosSha256}</code></dd>
+                    </div>
+                  </>
+                )}
               </dl>
             </div>
 
             <div className="apk-verify-card">
               <div className="apk-verify-card__top">
-                <span>ANDROID TV CHECKSUMS (v{RELEASE_INTEGRITY.tvVersion})</span>
-                <span className="apk-verify-ok">{RELEASE_INTEGRITY.tvPackageName}</span>
+                <span>ANDROID TV CHECKSUMS</span>
+                <span className="apk-verify-ok">v{RELEASE_INTEGRITY.tvVersion}</span>
               </div>
               <dl className="apk-verify-list">
-                <div className="apk-verify-row">
-                  <dt>TV Package &amp; Version</dt>
-                  <dd>
-                    <code>{RELEASE_INTEGRITY.tvPackageName}</code> · v{RELEASE_INTEGRITY.tvVersion} (Code {RELEASE_INTEGRITY.tvCode}) · SDK {RELEASE_INTEGRITY.minSdk}&ndash;{RELEASE_INTEGRITY.targetSdk}
-                  </dd>
-                </div>
                 <div className="apk-verify-row">
                   <dt>aniwings-tv-v1.4.0-universal.apk ({RELEASE_INTEGRITY.tvUniversalSize})</dt>
                   <dd className="apk-hash-line">
@@ -811,19 +797,35 @@ export default function DownloadHub({
                     </button>
                   </dd>
                 </div>
+                {showAllChecksums && (
+                  <>
+                    <div className="apk-verify-row">
+                      <dt>aniwings-tv-v1.4.0-arm64-v8a.apk SHA-256</dt>
+                      <dd><code>{RELEASE_INTEGRITY.tvArm64Sha256}</code></dd>
+                    </div>
+                    <div className="apk-verify-row">
+                      <dt>aniwings-tv-v1.4.0-armeabi-v7a.apk SHA-256</dt>
+                      <dd><code>{RELEASE_INTEGRITY.tvArmv7Sha256}</code></dd>
+                    </div>
+                  </>
+                )}
                 <div className="apk-verify-row">
-                  <dt>aniwings-tv-v1.4.0-arm64-v8a.apk SHA-256</dt>
-                  <dd><code>{RELEASE_INTEGRITY.tvArm64Sha256}</code></dd>
-                </div>
-                <div className="apk-verify-row">
-                  <dt>aniwings-tv-v1.4.0-armeabi-v7a.apk SHA-256</dt>
-                  <dd><code>{RELEASE_INTEGRITY.tvArmv7Sha256}</code></dd>
-                </div>
-                <div className="apk-verify-row">
-                  <dt>VirusTotal &amp; Key Exposure Note</dt>
-                  <dd>
-                    <code>0 / N</code> on VirusTotal means zero detections (clean). Checksums above match
-                    GitHub Release assets 1:1 with no signing certificate serials or keys exposed.
+                  <dt>Additional Build Checksums</dt>
+                  <dd className="apk-hash-line">
+                    <span>
+                      {showAllChecksums
+                        ? 'Showing all ABI & iOS release SHA-256 checksums.'
+                        : 'Architecture splits & iOS checksums hidden by default.'}
+                    </span>
+                    <button
+                      type="button"
+                      className="dl-copy-btn"
+                      onClick={() => setShowAllChecksums((prev) => !prev)}
+                      aria-expanded={showAllChecksums}
+                    >
+                      <i className={showAllChecksums ? 'ri-eye-off-line' : 'ri-eye-line'} aria-hidden="true"></i>
+                      <span>{showAllChecksums ? 'Hide' : 'Show All'}</span>
+                    </button>
                   </dd>
                 </div>
               </dl>

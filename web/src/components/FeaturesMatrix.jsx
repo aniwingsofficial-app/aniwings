@@ -560,17 +560,16 @@ export default function FeaturesMatrix({ version = '1.4.2' }) {
                         <div>
                           <strong>SHA-256 Verified Releases &amp; VirusTotal Lookup</strong>
                           <span>
-                            <code>AniWings-universal.apk</code> (v{version}, <code>com.aniwings.app</code>)
-                            matches SHA-256 <code>ff9947d1...36fbcf31</code>. On VirusTotal,{' '}
-                            <code>0</code> detections means zero vendors flagged the file as malicious
-                            (clean).{' '}
+                            <code>AniWings-universal.apk</code> (v{version}) matches SHA-256{' '}
+                            <code>ff9947d1...36fbcf31</code>. On VirusTotal, <code>0</code> detections
+                            means zero vendors flagged the file as malicious (clean).{' '}
                             <a
-                              href="https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31"
+                              href="https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31/detection"
                               target="_blank"
                               rel="noopener noreferrer"
                               className="wb-inline-link"
                             >
-                              Check SHA-256 on VirusTotal
+                              Check VirusTotal Detection
                             </a>
                             .
                           </span>
