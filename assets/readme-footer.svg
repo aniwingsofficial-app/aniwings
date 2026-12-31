@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="100%" role="img" aria-label="AniWings Watch Discover Track Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08090D"/>
+      <stop offset="100%" stop-color="#140B12"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F42A52" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#7AC9FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#3DDC84" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="footClip"><rect x="1" y="1" width="1198" height="118" rx="18"/></clipPath>
+    <style>
+      .t-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .t-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes waveSlide {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-600px); }
+      }
+      .wave-track { animation: waveSlide 9s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1200" height="120" fill="url(#footBg)"/>
+    <g class="wave-track" opacity="0.55">
+      <path d="M0,78 Q150,46 300,78 T600,78 T900,78 T1200,78 T1500,78 T1800,78 L1800,120 L0,120 Z" fill="url(#waveGrad)"/>
+    </g>
+    <text x="600" y="48" text-anchor="middle" fill="#F5F7FA" font-size="22" font-weight="800" letter-spacing="-0.4" class="t-sans">
+      Watch. Discover. Track.
+    </text>
+    <text x="600" y="76" text-anchor="middle" fill="#A9B3C4" font-size="12.5" letter-spacing="1.4" class="t-mono">
+      ANDROID · IOS · ANDROID TV · WINDOWS · LINUX — BUILT INDEPENDENTLY FOR ANIME FANS
+    </text>
+  </g>
+  <rect x="1" y="1" width="1198" height="118" rx="18" fill="none" stroke="rgba(255,255,255,0.14)"/>
+</svg>

@@ -41,7 +41,7 @@ export default function Footer() {
       <div className="aw-container">
         <div className="footer-grid">
           <div className="footer-brand-col">
-            <Link to="/" className="footer-brand">
+            <Link to="/" className="footer-brand" aria-label="AniWings">
               <img src="/images/logo.png" alt="AniWings logo" />
               <span>
                 Ani<span className="accent">Wings</span>
@@ -115,7 +115,7 @@ export default function Footer() {
               </li>
               <li>
                 <a href="/#apk-verification" onClick={(e) => handleSectionLink(e, 'apk-verification')}>
-                  APK Certificate &amp; VirusTotal
+                  SHA-256 &amp; VirusTotal
                 </a>
               </li>
               <li>

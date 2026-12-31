@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="100%" role="img" aria-label="AniWings Cross-Platform Ecosystem Strip">
+  <defs>
+    <linearGradient id="stripBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0D14"/>
+      <stop offset="50%" stop-color="#101420"/>
+      <stop offset="100%" stop-color="#0B0D14"/>
+    </linearGradient>
+    <linearGradient id="linePulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3DDC84" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F42A52" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00A8E1" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .t-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .t-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes slideGlow {
+        0% { transform: translateX(-280px); }
+        100% { transform: translateX(1200px); }
+      }
+      .pulse-bar { animation: slideGlow 4.2s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="130" rx="16" fill="url(#stripBg)" stroke="rgba(255,255,255,0.12)"/>
+  <clipPath id="stripClip"><rect x="1" y="1" width="1198" height="130" rx="16"/></clipPath>
+
+  <g clip-path="url(#stripClip)">
+    <rect x="0" y="1" width="260" height="2.5" fill="url(#linePulse)" class="pulse-bar"/>
+  </g>
+
+  <!-- 5 Platform Nodes -->
+  <!-- Android Mobile -->
+  <g transform="translate(26, 20)">
+    <rect width="212" height="92" rx="12" fill="#131824" stroke="rgba(61,220,132,0.35)"/>
+    <circle cx="22" cy="24" r="5" fill="#3DDC84">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="28" fill="#F5F7FA" font-size="14" font-weight="700" class="t-sans">Android Mobile</text>
+    <text x="16" y="54" fill="#3DDC84" font-size="13" font-weight="700" class="t-mono">v1.4.2 · 204.3 MB</text>
+    <text x="16" y="75" fill="#8C97AA" font-size="11" class="t-mono">Discord RPC · Extensions · DNS</text>
+  </g>
+
+  <!-- iOS -->
+  <g transform="translate(258, 20)">
+    <rect width="212" height="92" rx="12" fill="#131824" stroke="rgba(255,255,255,0.22)"/>
+    <circle cx="22" cy="24" r="5" fill="#F5F7FA">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="28" fill="#F5F7FA" font-size="14" font-weight="700" class="t-sans">iOS (iPhone &amp; iPad)</text>
+    <text x="16" y="54" fill="#E5E9F0" font-size="13" font-weight="700" class="t-mono">v1.4.2 · 61.8 MB</text>
+    <text x="16" y="75" fill="#8C97AA" font-size="11" class="t-mono">Discord RPC · IPA · Custom DNS</text>
+  </g>
+
+  <!-- Android TV -->
+  <g transform="translate(490, 20)">
+    <rect width="220" height="92" rx="12" fill="#131824" stroke="rgba(0,168,225,0.42)"/>
+    <circle cx="22" cy="24" r="5" fill="#00A8E1">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="28" fill="#F5F7FA" font-size="14" font-weight="700" class="t-sans">Android TV</text>
+    <text x="16" y="54" fill="#00A8E1" font-size="13" font-weight="700" class="t-mono">v1.4.0 · 71.5 MB</text>
+    <text x="16" y="75" fill="#8C97AA" font-size="11" class="t-mono">Night Queue · Remote · DNS</text>
+  </g>
+
+  <!-- Windows -->
+  <g transform="translate(730, 20)">
+    <rect width="212" height="92" rx="12" fill="#131824" stroke="rgba(0,120,212,0.40)"/>
+    <circle cx="22" cy="24" r="5" fill="#4DA6FF">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="28" fill="#F5F7FA" font-size="14" font-weight="700" class="t-sans">Windows PC (x64)</text>
+    <text x="16" y="54" fill="#7AC9FF" font-size="13" font-weight="700" class="t-mono">v1.3.2 · 60.0 MB</text>
+    <text x="16" y="75" fill="#8C97AA" font-size="11" class="t-mono">MAL/AL Sync · Custom DNS</text>
+  </g>
+
+  <!-- Linux -->
+  <g transform="translate(962, 20)">
+    <rect width="212" height="92" rx="12" fill="#131824" stroke="rgba(252,198,36,0.35)"/>
+    <circle cx="22" cy="24" r="5" fill="#FCC624">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="28" fill="#F5F7FA" font-size="14" font-weight="700" class="t-sans">Linux (AppImage)</text>
+    <text x="16" y="54" fill="#FCC624" font-size="13" font-weight="700" class="t-mono">v1.3.2 · 42.7 MB</text>
+    <text x="16" y="75" fill="#8C97AA" font-size="11" class="t-mono">MAL/AL Sync · Custom DNS</text>
+  </g>
+</svg>

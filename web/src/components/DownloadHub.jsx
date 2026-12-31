@@ -28,31 +28,30 @@ function detectClientOS() {
   return 'android';
 }
 
-const APK_VERIFICATION = {
-  fileName: 'AniWings-universal.apk',
+const RELEASE_INTEGRITY = {
+  mobileVersion: '1.4.2',
+  mobileCode: '23',
   packageName: 'com.aniwings.app',
   mainActivity: 'com.aniwings.app.IntroActivity',
-  displayedVersion: '1.4.1',
-  internalVersion: '22',
   minSdk: '24',
   targetSdk: '36',
-  exactSize: '200.03 MB (209,751,709 bytes)',
-  vtScore: '0 / 66',
-  vtSummary: 'No security vendors flagged this file as malicious',
-  analyzedAt: '2026-12-24 05:06:03 UTC',
-  vtDetectionUrl:
-    'https://www.virustotal.com/gui/file/3d4f5c949ce6737ceb3536f927199b94985f94278f3148c2d8cecb6d9ceb8236/detection',
-  vtDetailsUrl:
-    'https://www.virustotal.com/gui/file/3d4f5c949ce6737ceb3536f927199b94985f94278f3148c2d8cecb6d9ceb8236/details',
-  sha256: '3d4f5c949ce6737ceb3536f927199b94985f94278f3148c2d8cecb6d9ceb8236',
-  sha1: '9bc2c75bbb1afcfbd624888b40b25544ae7ff6bf',
-  md5: '34aacad97ccf8d81bc7cc49ec928449c',
-  certSubject: 'CN:AniWings, O:AniWings, OU:Android',
-  certIssuer: 'CN:AniWings, O:AniWings, OU:Android',
-  certSerial: 'cfeee9cea034ae60',
-  certThumbprint: '6ebd252ba533b27a9c8e1d1f5be0d627e5f65005',
-  certValidFrom: '2026-09-15 14:17:24',
-  certValidTo: '2054-01-31 14:17:24',
+  universalSize: '204.35 MB (214,272,863 bytes)',
+  universalSha256: 'ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31',
+  arm64Sha256: '8b4558595749961059608198e61c7028abcec62b56500a8634aa3da1a8d4d80b',
+  armv7Sha256: '0ba743c2473dc2be42321d4e2e2e2b7e2738fda03d281163aa63ad7b0b991d30',
+  iosSha256: 'a9b40231fca4109b85a0bf34e22bd080c615cefe363a8e1731f1c199ba88f551',
+  iosSize: '61.76 MB (64,758,029 bytes)',
+  tvVersion: '1.4.0',
+  tvCode: '21',
+  tvPackageName: 'com.example.aniwings',
+  tvUniversalSize: '71.45 MB (74,924,328 bytes)',
+  tvUniversalSha256: '4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507',
+  tvArm64Sha256: '9b47a20418d0ce1413d2acd1e0ddbf91185e2259d14c65f861603313a3315eae',
+  tvArmv7Sha256: '2c7ceb0c2b1188ebe1245e8285d6d0e48689f0f37d904e45b4e065cddabfd37e',
+  vtMobileUrl:
+    'https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31',
+  vtTvUrl:
+    'https://www.virustotal.com/gui/file/4d42846dadb316a6d6a822fc34d13b6ca7ae22a2efa65d722817032efadb1507',
 };
 
 export default function DownloadHub({
@@ -60,7 +59,7 @@ export default function DownloadHub({
   downloadStats,
   highlightedPlatform,
 }) {
-  const [selectedOS, setSelectedOS] = useState(detectClientOS);
+  const [selectedOS, setSelectedOS] = useState('android');
   const [cardTabs, setCardTabs] = useState({
     android: 'notes',
     ios: 'notes',
@@ -80,9 +79,7 @@ export default function DownloadHub({
   };
 
   useEffect(() => {
-    if (highlightedPlatform) {
-      setSelectedOS(highlightedPlatform);
-    }
+    setSelectedOS(highlightedPlatform || detectClientOS());
   }, [highlightedPlatform]);
 
   const setCardTab = (id, tab) => {
@@ -90,11 +87,11 @@ export default function DownloadHub({
   };
 
   const DEFAULT_GITHUB_RELEASE_URL =
-    'https://github.com/aniwingsofficial-app/aniwings/releases/download/v1.4.1/AniWings-universal.apk';
+    'https://github.com/aniwingsofficial-app/aniwings/releases/download/v1.4.2/AniWings-universal.apk';
   const DEFAULT_IOS_RELEASE_URL =
-    'https://github.com/aniwingsofficial-app/aniwings/releases/download/ios-v1.4.1/AniWings-ios.ipa';
+    'https://github.com/aniwingsofficial-app/aniwings/releases/download/ios-v1.4.2/AniWings-ios.ipa';
   const DEFAULT_TV_RELEASE_URL =
-    'https://github.com/aniwingsofficial-app/aniwings/releases/download/tv-v1.3.6/aniwings-tv-v1.3.6-universal.apk';
+    'https://github.com/aniwingsofficial-app/aniwings/releases/download/tv-v1.4.0/aniwings-tv-v1.4.0-universal.apk';
   const DEFAULT_WINDOWS_SETUP_URL =
     'https://github.com/aniwingsofficial-app/aniwings/releases/download/windows-v1.3.2/aniwings-desktop-windows-v1.3.2-setup.exe';
   const DEFAULT_WINDOWS_EXE_URL =
@@ -104,20 +101,20 @@ export default function DownloadHub({
   const DEFAULT_LINUX_APPIMAGE_URL =
     'https://github.com/aniwingsofficial-app/aniwings/releases/download/linux-v1.3.2/aniwings-desktop-linux-v1.3.2.AppImage';
 
-  const androidVersion = updateData?.version || '1.4.1';
+  const androidVersion = updateData?.version || '1.4.2';
   const downloadUrl = updateData?.url || DEFAULT_GITHUB_RELEASE_URL;
   const universalDownloadUrl = updateData?.universalUrl || downloadUrl;
   const arm64DownloadUrl = updateData?.arm64Url || downloadUrl;
   const armv7DownloadUrl = updateData?.armv7Url || updateData?.armV7Url || downloadUrl;
-  const fileSize = updateData?.fileSize || '198.5 MB';
-  const updatedAt = updateData?.updatedAt || '2026-12-16';
+  const fileSize = updateData?.fileSize || '204.3 MB';
+  const updatedAt = updateData?.updatedAt || '2026-12-31';
   const releaseNotes = updateData?.releaseNotes;
 
   const iosData = updateData?.ios;
   const iosDownloadUrl = iosData?.ipaUrl || iosData?.url || updateData?.iosUrl || DEFAULT_IOS_RELEASE_URL;
-  const iosFileSize = iosData?.fileSize || '59.8 MB';
-  const iosVersion = iosData?.version || '1.4.1';
-  const iosUpdatedAt = iosData?.updatedAt || '2026-12-16';
+  const iosFileSize = iosData?.fileSize || '61.8 MB';
+  const iosVersion = iosData?.version || '1.4.2';
+  const iosUpdatedAt = iosData?.updatedAt || '2026-12-31';
   const iosReleaseNotes = iosData?.releaseNotes;
 
   const tvData = updateData?.tv;
@@ -125,9 +122,9 @@ export default function DownloadHub({
   const tvUniversalDownloadUrl = tvData?.universalUrl || updateData?.tvUniversalUrl || tvDownloadUrl;
   const tvArm64DownloadUrl = tvData?.arm64Url || updateData?.tvArm64Url || tvDownloadUrl;
   const tvArmv7DownloadUrl = tvData?.armv7Url || updateData?.tvArmv7Url || tvDownloadUrl;
-  const tvFileSize = tvData?.fileSize || '70.6 MB';
-  const tvVersion = tvData?.version || '1.3.6';
-  const tvUpdatedAt = tvData?.updatedAt || '2026-12-19';
+  const tvFileSize = tvData?.fileSize || '71.5 MB';
+  const tvVersion = tvData?.version || '1.4.0';
+  const tvUpdatedAt = tvData?.updatedAt || '2026-12-31';
 
   const windowsData = updateData?.windows || updateData?.desktop?.windows || updateData?.desktop;
   const windowsSetupDownloadUrl =
@@ -170,7 +167,7 @@ export default function DownloadHub({
       size: fileSize,
       file: 'AniWings-universal.apk',
       url: universalDownloadUrl,
-      note: 'Universal APK works on all modern Android phones & tablets.',
+      note: 'Universal APK with Discord RPC (Mobile-only), Custom DNS, Lucky Wheel & TV Companion.',
     },
     ios: {
       name: 'iOS (iPhone & iPad)',
@@ -178,7 +175,7 @@ export default function DownloadHub({
       size: iosFileSize,
       file: 'AniWings-ios.ipa',
       url: iosDownloadUrl,
-      note: 'Install via SideStore, AltStore, Sideloadly, Feather, or TrollStore.',
+      note: 'Install via SideStore, AltStore, Sideloadly, Feather, or TrollStore. Includes Discord RPC & Custom DNS.',
     },
     tv: {
       name: 'Android TV & Google TV',
@@ -186,7 +183,7 @@ export default function DownloadHub({
       size: tvFileSize,
       file: `aniwings-tv-v${tvVersion}-universal.apk`,
       url: tvUniversalDownloadUrl,
-      note: 'Built for D-pad remotes on Android TV, Google TV, Fire TV, and Shield.',
+      note: 'Dark cinema redesign with Continue on TV, Night Queue auto-play, QR login & Custom DNS.',
     },
     windows: {
       name: 'Windows 10 & 11 (64-bit)',
@@ -194,7 +191,7 @@ export default function DownloadHub({
       size: windowsFileSize,
       file: `aniwings-desktop-windows-v${windowsVersion}-setup.exe`,
       url: windowsSetupDownloadUrl,
-      note: 'Native 64-bit desktop client with MAL/AniList OAuth sync & Discord RPC.',
+      note: 'Native 64-bit desktop client with MAL/AniList OAuth sync & built-in Custom DNS.',
     },
     linux: {
       name: 'Linux (x86_64 AppImage)',
@@ -202,7 +199,7 @@ export default function DownloadHub({
       size: linuxFileSize,
       file: linuxFileName,
       url: linuxAppImageDownloadUrl,
-      note: 'Universal AppImage for Ubuntu, Debian, Fedora, Arch, and derivatives.',
+      note: 'Universal AppImage for Ubuntu, Debian, Fedora, Arch with MAL/AniList sync & Custom DNS.',
     },
   };
 
@@ -384,13 +381,15 @@ export default function DownloadHub({
               ) : (
                 <div className="dl-drawer-verify">
                   <p>
-                    <strong>VirusTotal {APK_VERIFICATION.vtScore}:</strong> {APK_VERIFICATION.vtSummary}.
+                    <strong>v{RELEASE_INTEGRITY.mobileVersion} SHA-256:</strong>{' '}
+                    <code>{RELEASE_INTEGRITY.universalSha256}</code>
                   </p>
                   <p>
-                    <strong>Thumbprint:</strong> <code>{APK_VERIFICATION.certThumbprint}</code>
+                    On VirusTotal, <code>0</code> detections means zero security vendors flagged the
+                    file as malicious (clean).
                   </p>
                   <a href="#apk-verification" className="dl-verify-jump">
-                    <span>Inspect SHA-256 &amp; Signing Certificate below</span>
+                    <span>Inspect verified SHA-256 checksums &amp; VirusTotal below</span>
                     <i className="ri-arrow-down-line" aria-hidden="true"></i>
                   </a>
                 </div>
@@ -542,7 +541,7 @@ export default function DownloadHub({
                 <ol className="dl-drawer-steps">
                   <li>Open <strong>Downloader by AFTVnews</strong> on Android TV / Google TV / Fire TV.</li>
                   <li>Visit <code>aniwings-app.pages.dev</code> or transfer via USB drive.</li>
-                  <li>Pair your account using Mobile ↔ TV QR Login or direct remote login.</li>
+                  <li>Pair via restored QR Login or use Continue on TV, Night Queue &amp; Custom DNS.</li>
                 </ol>
               )}
             </div>
@@ -695,47 +694,49 @@ export default function DownloadHub({
                 <ol className="dl-drawer-steps">
                   <li>Tested on Ubuntu, Debian, Fedora, Arch Linux, and Mint.</li>
                   <li>Run <code>chmod +x</code> on the <code>.AppImage</code> or enable execute in Properties.</li>
-                  <li>Hardware-accelerated playback with OAuth MAL/AniList library sync.</li>
+                  <li>Hardware-accelerated playback with OAuth MAL/AniList sync &amp; built-in Custom DNS.</li>
                 </ol>
               )}
             </div>
           </article>
         </div>
 
-        {/* Android APK Signing Certificate & VirusTotal Verification Panel */}
+        {/* Release Integrity & VirusTotal Verification Panel */}
         <div className="apk-verify-panel" id="apk-verification">
           <div className="apk-verify-head">
             <div>
               <span className="apk-verify-badge">
                 <i className="ri-shield-check-line" aria-hidden="true"></i>
-                <span>VIRUSTOTAL {APK_VERIFICATION.vtScore} CLEAN · {APK_VERIFICATION.analyzedAt}</span>
+                <span>SHA-256 ALIGNED · VIRUSTOTAL 0 DETECTIONS = CLEAN · v{RELEASE_INTEGRITY.mobileVersion} &amp; TV v{RELEASE_INTEGRITY.tvVersion}</span>
               </span>
-              <h3>Android Release Verification &amp; Signing Certificate</h3>
+              <h3>Release Integrity &amp; VirusTotal Verification</h3>
               <p>
-                Verify <code>{APK_VERIFICATION.fileName}</code> ({APK_VERIFICATION.exactSize}) against the
-                published Android signing certificate and cryptographic checksums before installing.
+                Verify downloaded binaries against their official GitHub Release SHA-256 checksums.
+                On VirusTotal, a <code>0 / N</code> score means <strong>zero vendors flagged any threat (clean)</strong>.
+                No private signing keys or certificate credentials are published.
               </p>
             </div>
 
             <div className="apk-verify-actions">
               <a
-                href={APK_VERIFICATION.vtDetectionUrl}
+                href={RELEASE_INTEGRITY.vtMobileUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="aw-btn aw-btn--primary"
               >
                 <i className="ri-shield-star-line" aria-hidden="true"></i>
-                <span>VirusTotal Scan ({APK_VERIFICATION.vtScore})</span>
+                <span>VirusTotal · Mobile v{RELEASE_INTEGRITY.mobileVersion}</span>
                 <i className="ri-external-link-line" aria-hidden="true"></i>
               </a>
               <a
-                href={APK_VERIFICATION.vtDetailsUrl}
+                href={RELEASE_INTEGRITY.vtTvUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="aw-btn aw-btn--outline"
               >
-                <i className="ri-file-shield-2-line" aria-hidden="true"></i>
-                <span>Certificate Details</span>
+                <i className="ri-tv-2-line" aria-hidden="true"></i>
+                <span>VirusTotal · TV v{RELEASE_INTEGRITY.tvVersion}</span>
+                <i className="ri-external-link-line" aria-hidden="true"></i>
               </a>
             </div>
           </div>
@@ -743,84 +744,87 @@ export default function DownloadHub({
           <div className="apk-verify-grid">
             <div className="apk-verify-card">
               <div className="apk-verify-card__top">
-                <span>SIGNING CERTIFICATE</span>
-                <span className="apk-verify-ok">SELF-SIGNED RELEASE KEY</span>
+                <span>MOBILE &amp; IOS CHECKSUMS (v{RELEASE_INTEGRITY.mobileVersion})</span>
+                <span className="apk-verify-ok">{RELEASE_INTEGRITY.packageName}</span>
               </div>
               <dl className="apk-verify-list">
                 <div className="apk-verify-row">
-                  <dt>Subject</dt>
-                  <dd><code>{APK_VERIFICATION.certSubject}</code></dd>
+                  <dt>Package &amp; Version</dt>
+                  <dd>
+                    <code>{RELEASE_INTEGRITY.packageName}</code> · v{RELEASE_INTEGRITY.mobileVersion} (Code {RELEASE_INTEGRITY.mobileCode}) · SDK {RELEASE_INTEGRITY.minSdk}&ndash;{RELEASE_INTEGRITY.targetSdk}
+                  </dd>
                 </div>
                 <div className="apk-verify-row">
-                  <dt>Issuer</dt>
-                  <dd><code>{APK_VERIFICATION.certIssuer}</code></dd>
-                </div>
-                <div className="apk-verify-row">
-                  <dt>Serial Number</dt>
-                  <dd><code>{APK_VERIFICATION.certSerial}</code></dd>
-                </div>
-                <div className="apk-verify-row">
-                  <dt>Thumbprint</dt>
+                  <dt>AniWings-universal.apk ({RELEASE_INTEGRITY.universalSize})</dt>
                   <dd className="apk-hash-line">
-                    <code>{APK_VERIFICATION.certThumbprint}</code>
+                    <code>{RELEASE_INTEGRITY.universalSha256}</code>
                     <button
                       type="button"
                       className="dl-copy-btn"
-                      onClick={() => handleCopyValue('thumbprint', APK_VERIFICATION.certThumbprint)}
-                      aria-label="Copy certificate thumbprint"
+                      onClick={() => handleCopyValue('sha256-mobile', RELEASE_INTEGRITY.universalSha256)}
+                      aria-label="Copy Mobile Universal APK SHA-256 checksum"
                     >
-                      <i className={copiedField === 'thumbprint' ? 'ri-check-line' : 'ri-file-copy-line'} aria-hidden="true"></i>
-                      <span>{copiedField === 'thumbprint' ? 'Copied' : 'Copy'}</span>
+                      <i className={copiedField === 'sha256-mobile' ? 'ri-check-line' : 'ri-file-copy-line'} aria-hidden="true"></i>
+                      <span>{copiedField === 'sha256-mobile' ? 'Copied' : 'Copy'}</span>
                     </button>
                   </dd>
                 </div>
                 <div className="apk-verify-row">
-                  <dt>Valid Window</dt>
-                  <dd>
-                    <code>{APK_VERIFICATION.certValidFrom}</code> &rarr; <code>{APK_VERIFICATION.certValidTo}</code>
-                  </dd>
+                  <dt>AniWings-arm64-v8a.apk SHA-256</dt>
+                  <dd><code>{RELEASE_INTEGRITY.arm64Sha256}</code></dd>
+                </div>
+                <div className="apk-verify-row">
+                  <dt>AniWings-armeabi-v7a.apk SHA-256</dt>
+                  <dd><code>{RELEASE_INTEGRITY.armv7Sha256}</code></dd>
+                </div>
+                <div className="apk-verify-row">
+                  <dt>AniWings-ios.ipa ({RELEASE_INTEGRITY.iosSize})</dt>
+                  <dd><code>{RELEASE_INTEGRITY.iosSha256}</code></dd>
                 </div>
               </dl>
             </div>
 
             <div className="apk-verify-card">
               <div className="apk-verify-card__top">
-                <span>PACKAGE &amp; FILE CHECKSUMS</span>
-                <span className="apk-verify-ok">{APK_VERIFICATION.packageName}</span>
+                <span>ANDROID TV CHECKSUMS (v{RELEASE_INTEGRITY.tvVersion})</span>
+                <span className="apk-verify-ok">{RELEASE_INTEGRITY.tvPackageName}</span>
               </div>
               <dl className="apk-verify-list">
                 <div className="apk-verify-row">
-                  <dt>Package &amp; Version</dt>
+                  <dt>TV Package &amp; Version</dt>
                   <dd>
-                    <code>{APK_VERIFICATION.packageName}</code> · v{APK_VERIFICATION.displayedVersion} (Code {APK_VERIFICATION.internalVersion}) · SDK {APK_VERIFICATION.minSdk}&ndash;{APK_VERIFICATION.targetSdk}
+                    <code>{RELEASE_INTEGRITY.tvPackageName}</code> · v{RELEASE_INTEGRITY.tvVersion} (Code {RELEASE_INTEGRITY.tvCode}) · SDK {RELEASE_INTEGRITY.minSdk}&ndash;{RELEASE_INTEGRITY.targetSdk}
                   </dd>
                 </div>
                 <div className="apk-verify-row">
-                  <dt>Main Activity</dt>
-                  <dd><code>{APK_VERIFICATION.mainActivity}</code></dd>
-                </div>
-                <div className="apk-verify-row">
-                  <dt>SHA-256</dt>
+                  <dt>aniwings-tv-v1.4.0-universal.apk ({RELEASE_INTEGRITY.tvUniversalSize})</dt>
                   <dd className="apk-hash-line">
-                    <code>{APK_VERIFICATION.sha256}</code>
+                    <code>{RELEASE_INTEGRITY.tvUniversalSha256}</code>
                     <button
                       type="button"
                       className="dl-copy-btn"
-                      onClick={() => handleCopyValue('sha256', APK_VERIFICATION.sha256)}
-                      aria-label="Copy SHA-256 checksum"
+                      onClick={() => handleCopyValue('sha256-tv', RELEASE_INTEGRITY.tvUniversalSha256)}
+                      aria-label="Copy TV Universal APK SHA-256 checksum"
                     >
-                      <i className={copiedField === 'sha256' ? 'ri-check-line' : 'ri-file-copy-line'} aria-hidden="true"></i>
-                      <span>{copiedField === 'sha256' ? 'Copied' : 'Copy'}</span>
+                      <i className={copiedField === 'sha256-tv' ? 'ri-check-line' : 'ri-file-copy-line'} aria-hidden="true"></i>
+                      <span>{copiedField === 'sha256-tv' ? 'Copied' : 'Copy'}</span>
                     </button>
                   </dd>
                 </div>
                 <div className="apk-verify-row">
-                  <dt>SHA-1</dt>
-                  <dd><code>{APK_VERIFICATION.sha1}</code></dd>
+                  <dt>aniwings-tv-v1.4.0-arm64-v8a.apk SHA-256</dt>
+                  <dd><code>{RELEASE_INTEGRITY.tvArm64Sha256}</code></dd>
                 </div>
                 <div className="apk-verify-row">
-                  <dt>MD5</dt>
-                  <dd><code>{APK_VERIFICATION.md5}</code></dd>
+                  <dt>aniwings-tv-v1.4.0-armeabi-v7a.apk SHA-256</dt>
+                  <dd><code>{RELEASE_INTEGRITY.tvArmv7Sha256}</code></dd>
+                </div>
+                <div className="apk-verify-row">
+                  <dt>VirusTotal &amp; Key Exposure Note</dt>
+                  <dd>
+                    <code>0 / N</code> on VirusTotal means zero detections (clean). Checksums above match
+                    GitHub Release assets 1:1 with no signing certificate serials or keys exposed.
+                  </dd>
                 </div>
               </dl>
             </div>

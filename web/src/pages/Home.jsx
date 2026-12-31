@@ -38,8 +38,8 @@ export default function Home({ updateData }) {
     return () => clearTimeout(timer);
   }, [location.state]);
 
-  const androidVersion = updateData?.version || '1.4.1';
-  const tvVersion = updateData?.tv?.version || '1.3.6';
+  const androidVersion = updateData?.version || '1.4.2';
+  const tvVersion = updateData?.tv?.version || '1.4.0';
   const desktopVersion = updateData?.windows?.version || updateData?.desktop?.version || '1.3.2';
 
   return (

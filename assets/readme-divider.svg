@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="100%" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F42A52" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F42A52" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#7AC9FF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="divClip">
+      <rect x="0" y="10" width="1200" height="4" rx="2"/>
+    </clipPath>
+    <style>
+      @keyframes sweep {
+        0% { transform: translateX(-320px); }
+        100% { transform: translateX(1220px); }
+      }
+      .div-beam { animation: sweep 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="11" width="1200" height="2" rx="1" fill="rgba(130,145,170,0.22)"/>
+  <g clip-path="url(#divClip)">
+    <rect x="0" y="10" width="320" height="4" rx="2" fill="url(#divSweep)" class="div-beam"/>
+  </g>
+  <circle cx="600" cy="12" r="4.5" fill="#F42A52">
+    <animate attributeName="r" values="3.5;5.5;3.5" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -6,9 +6,9 @@ Security updates and bug fixes are actively provided for the latest release on e
 
 | Platform | Supported Version | Status |
 | :--- | :--- | :--- |
-| Android Mobile | `v1.4.1` | ✅ Supported |
-| iOS (`.ipa`) | `v1.4.1` | ✅ Supported |
-| Android TV | `v1.3.6` | ✅ Supported |
+| Android Mobile | `v1.4.2` | ✅ Supported |
+| iOS (`.ipa`) | `v1.4.2` | ✅ Supported |
+| Android TV | `v1.4.0` | ✅ Supported |
 | Windows & Linux Desktop | `v1.3.2` | ✅ Supported |
 | Older Releases | `< latest` | ❌ Unsupported |
 

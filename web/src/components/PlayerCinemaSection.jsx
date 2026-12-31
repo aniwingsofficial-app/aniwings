@@ -1,16 +1,16 @@
 import { useState } from 'react';
 
 const TICKER_ITEMS = [
-  'ANDROID MOBILE v1.4.1',
-  'IOS SIDELOAD .IPA v1.4.1',
-  'ANDROID TV v1.3.6',
+  'ANDROID MOBILE v1.4.2',
+  'IOS SIDELOAD .IPA v1.4.2',
+  'ANDROID TV v1.4.0',
   'WINDOWS 10/11 x64 v1.3.2',
   'LINUX APPIMAGE v1.3.2',
-  'MANGA & 880+ LIGHT NOVELS',
-  'NOVEL READ-ALOUD TTS',
-  'CONTINUE ON TV HANDOFF',
-  'SMARTER OP/ED AUTO-SKIP + UNDO',
-  'WATCH ROOMS + LOUNGE CHAT',
+  'DAILY LUCKY WHEEL · PERKS & SHOP',
+  '47 BADGES · WHATSAPP FRIENDS CHAT',
+  'TV COMPANION & NIGHT QUEUE',
+  'CUSTOM DNS (ALL DEVICES)',
+  'DISCORD RPC (MOBILE ONLY)',
   'ANILIST · MAL · KITSU · ANIDB',
   'ZERO MANDATORY ACCOUNTS',
 ];
@@ -70,11 +70,11 @@ const WATCH_PLATFORMS = {
     src: '/images/watch-desktop.png',
     alt: 'AniWings Desktop video player on Windows and Linux showing Demon Slayer Mugen Train with volume slider, episode switcher, and settings',
     topbarLeft: 'WATCH ON DESKTOP // WINDOWS & LINUX (1920×1080)',
-    topbarRight: '1:44:18 / 1:56:48 · HARDWARE ACCEL · DISCORD RPC',
+    topbarRight: '1:44:18 / 1:56:48 · HARDWARE ACCEL · CUSTOM DNS',
     aspectClass: 'is-desktop-watch',
     summaryTitle: 'Native Desktop Player (Windows & Linux)',
     summaryCopy:
-      'High-framerate 64-bit playback on Windows 10/11 and Linux AppImage with precision volume slider, inline episode drawer, real-time Discord Rich Presence, and two-way OAuth MAL/AniList sync.',
+      'High-framerate 64-bit playback on Windows 10/11 and Linux AppImage with precision volume slider, inline episode drawer, built-in Custom DNS, and two-way OAuth MAL/AniList sync.',
     hotspots: [
       {
         id: 'desk-vol',
@@ -117,11 +117,11 @@ const WATCH_PLATFORMS = {
     src: '/images/watch-tv.png',
     alt: 'AniWings Android TV video player showing Demon Slayer Mugen Train with remote-friendly D-pad controls and big-screen seekbar',
     topbarLeft: 'WATCH ON TV // ANDROID TV · GOOGLE TV · FIRE TV',
-    topbarRight: '1:44:18 / 1:56:48 · D-PAD · HDR + QR LOGIN',
+    topbarRight: '1:44:18 / 1:56:48 · NIGHT QUEUE · CUSTOM DNS',
     aspectClass: 'is-tv-watch',
-    summaryTitle: '10-Foot Living Room Player (Android TV & Fire TV)',
+    summaryTitle: 'Modern Dark Cinema TV Player (Android TV & Fire TV)',
     summaryCopy:
-      'Built specifically for TV remotes with oversized D-pad transport controls, Continue on TV handoff from your phone, Mobile ↔ TV QR pairing, HDR video support, and display color calibration.',
+      'Redesigned dark cinema UI built for TV remotes with full Continue on TV & Mobile Remote Control, Night Queue auto-play, automatic cross-device profile sync, restored QR login, and built-in Custom DNS.',
     hotspots: [
       {
         id: 'tv-dpad',
@@ -152,8 +152,8 @@ const WATCH_PLATFORMS = {
 };
 
 export default function PlayerCinemaSection({
-  version = '1.4.1',
-  tvVersion = '1.3.6',
+  version = '1.4.2',
+  tvVersion = '1.4.0',
   desktopVersion = '1.3.2',
 }) {
   const [platform, setPlatform] = useState('mobile');

@@ -12,13 +12,13 @@ export const LEGACY_BASE = {
 };
 
 export const FALLBACK_STATS = {
-  total: 9701,
-  mobile: 8618,
-  tv: 1002,
-  windows: 51,
-  linux: 13,
-  desktop: 64,
-  ios: 17,
+  total: 10308,
+  mobile: 8960,
+  tv: 1236,
+  windows: 71,
+  linux: 16,
+  desktop: 87,
+  ios: 25,
 };
 
 /**

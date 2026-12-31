@@ -8,7 +8,7 @@ const NAV_ITEMS = [
   { label: 'Downloads', href: '#section-download', id: 'section-download', icon: 'ri-download-2-line' },
 ];
 
-export default function Navbar({ version = '1.4.1' }) {
+export default function Navbar({ version = '1.4.2' }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('heading-content');
@@ -83,7 +83,7 @@ export default function Navbar({ version = '1.4.1' }) {
   return (
     <header className={`site-nav${scrolled ? ' is-scrolled' : ''}`}>
       <div className="site-nav__bar">
-        <Link to="/" className="site-nav__brand" onClick={() => setMenuOpen(false)}>
+        <Link to="/" className="site-nav__brand" aria-label="AniWings" onClick={() => setMenuOpen(false)}>
           <span className="site-nav__logo-frame">
             <img src="/images/logo.png" alt="AniWings" />
           </span>

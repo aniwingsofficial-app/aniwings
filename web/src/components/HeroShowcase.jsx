@@ -179,13 +179,13 @@ export default function HeroShowcase({
           </div>
 
           <h1 className="hero-title">
-            Watch anime, manga &amp; novels on <span className="hero-title__accent">AniWings.</span>
+            <span className="hero-title__accent">AniWings</span> &mdash; Watch anime, manga &amp; novels.
           </h1>
 
           <p className="hero-subtitle">
-            AniWings v{androidVersion} brings HD anime streaming, a full Manga &amp; 880+ Light
-            Novel reader, and synchronized Watch Rooms to Android, iOS, Android TV, Windows, and
-            Linux—with offline downloads, AniList &amp; MAL sync, and zero forced sign-ups.
+            AniWings v{androidVersion} &amp; TV v{tvVersion} bring the Daily Lucky Wheel, unified
+            Perks &amp; Shop, a 47-badge Permanent Vault, TV Companion &amp; Night Queue, and Custom
+            DNS across Android, iOS, Android TV, Windows, and Linux—with zero forced sign-ups.
           </p>
 
           <div className="hero-actions">

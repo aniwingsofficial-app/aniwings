@@ -8,6 +8,7 @@
     <meta name="description" content="Download AniWings for Android, iOS, Android TV, Windows &amp; Linux. Stream anime in Sub &amp; Dub, read manga &amp; 880+ light novels, and join Watch Rooms with no forced sign-ups or pop-up ads." />
     <meta name="keywords" content="aniwings, anime app, watch anime online, android anime app, ios anime ipa, desktop anime app, windows anime app, linux anime app, manga reader, light novel reader, subbed anime, dubbed anime" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="google-site-verification" content="_XELD2ll8cHPMOrNUdZzumh03lvGmOWnFCT2Y65oZ-8" />
     <meta name="application-name" content="AniWings" />
     <meta name="apple-mobile-web-app-title" content="AniWings" />
 
@@ -38,41 +39,54 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "AniWings",
-        "alternateName": ["AniWings App", "AniWings Official"],
-        "url": "https://aniwings-app.pages.dev/"
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "AniWings",
-        "softwareVersion": "1.4.1",
-        "applicationCategory": "EntertainmentApplication",
-        "operatingSystem": "Android, iOS, Android TV, Windows, Linux",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "description": "AniWings is a free anime streaming, manga and light novel reader, and Watch Room app for Android, iOS, Android TV, Windows, and Linux.",
-        "image": "https://aniwings-app.pages.dev/images/home.jpeg",
-        "url": "https://aniwings-app.pages.dev/"
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "AniWings",
-        "url": "https://aniwings-app.pages.dev/",
-        "logo": "https://aniwings-app.pages.dev/images/logo.png",
-        "sameAs": [
-          "https://discord.gg/WJfTDJmEVN",
-          "https://t.me/aniwings_community",
-          "https://www.reddit.com/r/AniWings_Official/"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://aniwings-app.pages.dev/#website",
+            "name": "AniWings",
+            "alternateName": ["AniWings App", "AniWings Official"],
+            "url": "https://aniwings-app.pages.dev/",
+            "description": "Official portal for AniWings anime streaming, manga, 880+ light novels, and synchronized Watch Rooms.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://aniwings-app.pages.dev/#organization"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://aniwings-app.pages.dev/#organization",
+            "name": "AniWings",
+            "url": "https://aniwings-app.pages.dev/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://aniwings-app.pages.dev/images/logo.png"
+            },
+            "sameAs": [
+              "https://github.com/aniwingsofficial-app/aniwings",
+              "https://discord.gg/WJfTDJmEVN",
+              "https://t.me/aniwings_community",
+              "https://www.reddit.com/r/AniWings_Official/"
+            ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://aniwings-app.pages.dev/#software",
+            "name": "AniWings",
+            "softwareVersion": "1.4.2",
+            "applicationCategory": "EntertainmentApplication",
+            "operatingSystem": "Android, iOS, Android TV, Windows, Linux",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "description": "AniWings is a free anime streaming, manga and light novel reader, and Watch Room app for Android, iOS, Android TV, Windows, and Linux.",
+            "image": "https://aniwings-app.pages.dev/images/home.jpeg",
+            "url": "https://aniwings-app.pages.dev/",
+            "publisher": {
+              "@id": "https://aniwings-app.pages.dev/#organization"
+            }
+          }
         ]
       }
     </script>

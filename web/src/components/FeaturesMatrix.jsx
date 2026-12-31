@@ -14,46 +14,46 @@ const ALL_CAPABILITIES = [
     num: '02',
     pillar: 'playback',
     icon: 'ri-translate-2',
-    title: 'Dual Audio & 27 App Languages',
+    title: 'Dual Audio, Themes & 27 Languages',
     summary:
-      'Switch instantly between Japanese SUB, English DUB, and multi-audio tracks during playback, alongside 27 localized app interface languages.',
-    spec: 'SUB · DUB · 27 UI LOCALES',
+      'Switch instantly between Japanese SUB, English DUB, and multi-audio tracks, alongside unified Perks & Shop with System Themes, Pongal collection, and 27 localized app languages.',
+    spec: 'PERKS & SHOP · 27 LOCALES',
   },
   {
     num: '03',
     pillar: 'playback',
     icon: 'ri-speed-up-line',
-    title: 'Buffering-Free Engine',
+    title: 'Custom DNS (All Devices) & Multi-CDN',
     summary:
-      'Stream in HD with fast CDN routing, multi-server automatic failover, and built-in DNS-over-HTTPS (DoH) options directly inside player settings.',
-    spec: 'MULTI-CDN · BUILT-IN DOH',
+      'Stream in HD with fast CDN routing, multi-server failover, and built-in Custom DNS presets (1.1.1.1, 8.8.8.8, 9.9.9.9, plus Mobile DoH) across Android, iOS, Android TV, Windows & Linux.',
+    spec: 'CUSTOM DNS · ALL DEVICES',
   },
   {
     num: '04',
     pillar: 'playback',
     icon: 'ri-picture-in-picture-2-line',
-    title: 'Smarter Auto-Skip & Android PiP',
+    title: 'TV Companion, Night Queue & PiP',
     summary:
-      'Skip OP/ED/Recap segments automatically with seekbar markers and an instant Undo control, plus full-frame Android Picture-in-Picture multitasking.',
-    spec: 'OP/ED/RECAP · UNDO · PIP',
+      'Hand off episodes with Continue on TV & Mobile Remote Control, auto-play via Night Queue, skip OP/ED/Recaps with Undo, and watch in Android Picture-in-Picture.',
+    spec: 'NIGHT QUEUE · TV REMOTE · PIP',
   },
   {
     num: '05',
     pillar: 'social',
     icon: 'ri-live-line',
-    title: 'Watch Rooms & Lounge Chat',
+    title: 'Watch Rooms, Lounge & Discord RPC',
     summary:
-      'Host redesigned Watch Rooms with live party mini-chat & episode sync, and join AniWings Lounge with polls, spoilers, media share cards, swipe-to-reply, editing & role pings.',
-    spec: 'SYNCED PARTY · LOUNGE',
+      'Host Watch Rooms with live mini-chat, open Home Announcements & Global Chat icons, chat in WhatsApp-style Friends Chat, and share live watch status via Mobile-only Discord Rich Presence.',
+    spec: 'WHATSAPP CHAT · MOBILE RPC',
   },
   {
     num: '06',
     pillar: 'social',
     icon: 'ri-chat-check-line',
-    title: 'Friends, Badges & Wrapped',
+    title: 'Lucky Wheel, 47 Badges & Pulse',
     summary:
-      'Chat with blue read ticks, online indicators, real-time mention & friend alerts, verified staff badges, the Permanent Badge Vault, and AniWings Wrapped recaps.',
-    spec: 'READ TICKS · BADGE VAULT',
+      'Spin the Daily Lucky Wheel with sound effects, collect 47 achievable badges with whole-year monthly cohorts in the Permanent Badge Vault, unlock Special Supporter perks, and try Community Pulse & Blind Mystery Pick.',
+    spec: '47 BADGES · LUCKY WHEEL',
   },
   {
     num: '07',
@@ -61,8 +61,8 @@ const ALL_CAPABILITIES = [
     icon: 'ri-book-open-line',
     title: 'Manga, Manhwa & 880+ Light Novels',
     summary:
-      'Read thousands of manga via dedicated sources (Saitama, Sukuna, Jinwoo, Denji) and 880+ official light novels with CBZ/CBR/PDF offline downloads, AMOLED themes & Android Read-Aloud TTS.',
-    spec: 'MANGA · 880+ NOVELS · TTS',
+      'Read thousands of manga and 880+ light novels with unseen episode/chapter counters, Manga reader & sync fixes, theme-matched skeleton loaders, offline downloads, AMOLED themes & Read-Aloud TTS.',
+    spec: 'MANGA · 880+ NOVELS · COUNTERS',
   },
   {
     num: '08',
@@ -104,10 +104,10 @@ const ALL_CAPABILITIES = [
     num: '12',
     pillar: 'reader',
     icon: 'ri-puzzle-line',
-    title: 'Extension Support',
+    title: 'Extension Search & Manager',
     summary:
-      'Expand Android Mobile catalogues with modular Aniyomi-compatible repository extensions, custom mirrors, and external scrapers directly inside the app.',
-    spec: 'ANIYOMI COMPATIBLE (ANDROID)',
+      'Discover titles via Extension-powered Search and manage modular Aniyomi-compatible repositories through the redesigned Extension Manager on Android Mobile.',
+    spec: 'EXT SEARCH · ANDROID',
   },
   {
     num: '13',
@@ -169,7 +169,7 @@ const PILLARS = [
   },
 ];
 
-export default function FeaturesMatrix({ version = '1.4.1' }) {
+export default function FeaturesMatrix({ version = '1.4.2' }) {
   const [viewMode, setViewMode] = useState('chapters');
   const [activePillar, setActivePillar] = useState('reader');
   const [spoilerRevealed, setSpoilerRevealed] = useState(false);
@@ -279,8 +279,8 @@ export default function FeaturesMatrix({ version = '1.4.1' }) {
                 {activePillar === 'playback' && (
                   <div className="workbench-card">
                     <div className="workbench-card__bar">
-                      <span>PLAYBACK TELEMETRY</span>
-                      <span className="wb-status-ok">CDN + DOH READY</span>
+                      <span>PLAYBACK &amp; CUSTOM DNS (ALL DEVICES)</span>
+                      <span className="wb-status-ok">DNS READY · MOBILE / TV / PC</span>
                     </div>
 
                     <div className="wb-seekbar-box">
@@ -339,8 +339,8 @@ export default function FeaturesMatrix({ version = '1.4.1' }) {
                 {activePillar === 'social' && (
                   <div className="workbench-card">
                     <div className="workbench-card__bar">
-                      <span>WATCH ROOM &amp; LOUNGE PREVIEW</span>
-                      <span className="wb-status-ok">SYNCED · 0.02s DRIFT</span>
+                      <span>PERKS · 47 BADGES · FRIENDS CHAT</span>
+                      <span className="wb-status-ok">LUCKY WHEEL · NIGHT QUEUE</span>
                     </div>
 
                     <div className="wb-room-banner">
@@ -558,18 +558,19 @@ export default function FeaturesMatrix({ version = '1.4.1' }) {
                       <div className="wb-audit-row">
                         <i className="ri-shield-check-line" aria-hidden="true"></i>
                         <div>
-                          <strong>Signed &amp; VirusTotal Verified APK (0 / 66)</strong>
+                          <strong>SHA-256 Verified Releases &amp; VirusTotal Lookup</strong>
                           <span>
-                            <code>AniWings-universal.apk</code> (<code>com.aniwings.app</code>) is signed by{' '}
-                            <code>CN:AniWings, O:AniWings, OU:Android</code> (Thumbprint{' '}
-                            <code>6ebd252b...65005</code>) with{' '}
+                            <code>AniWings-universal.apk</code> (v{version}, <code>com.aniwings.app</code>)
+                            matches SHA-256 <code>ff9947d1...36fbcf31</code>. On VirusTotal,{' '}
+                            <code>0</code> detections means zero vendors flagged the file as malicious
+                            (clean).{' '}
                             <a
-                              href="https://www.virustotal.com/gui/file/3d4f5c949ce6737ceb3536f927199b94985f94278f3148c2d8cecb6d9ceb8236/detection"
+                              href="https://www.virustotal.com/gui/file/ff9947d19250002a4037a65c41ead2ef9c93aaf93a728799dcaa50ff36fbcf31"
                               target="_blank"
                               rel="noopener noreferrer"
                               className="wb-inline-link"
                             >
-                              0 / 66 flags on VirusTotal
+                              Check SHA-256 on VirusTotal
                             </a>
                             .
                           </span>
